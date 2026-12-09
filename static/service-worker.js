@@ -2,7 +2,7 @@
 
 
 
-var CACHE_NAME = "saa-shell-v25";
+var CACHE_NAME = "saa-shell-v26";
 
 
 
@@ -17,6 +17,7 @@ var PAGES_TO_CACHE = [
   "/signup",
   "/demo-login",
   "/demo-signup",
+  "/offline",
   "/static/css/style.css",
   "/static/js/main.js",
   "/static/js/auth.js",
@@ -127,7 +128,9 @@ self.addEventListener("fetch", function (event) {
           if (saved) return saved;
 
           if (request.mode === "navigate") {
-            return caches.match("/offline");
+            return caches.match("/offline").then(function (info) {
+              return info || new Response("Offline", { status: 503, statusText: "Offline" });
+            });
           }
           return new Response("Offline", { status: 503, statusText: "Offline" });
         });

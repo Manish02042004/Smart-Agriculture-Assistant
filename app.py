@@ -536,8 +536,8 @@ def market_prices_page():
 
 
 @app.route("/offline")
-@login_required
 def offline():
+    """Public info page, so it can always be cached and shown when offline."""
     return render_template("offline.html")
 
 
