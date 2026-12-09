@@ -8,7 +8,6 @@
   var ORT_ASSETS_URL = "/static/vendor/onnxruntime/";
 
   var bundlePromise = null;
-  var serverReachable = true;
 
 
 
@@ -251,8 +250,8 @@
     box.innerHTML = "";
 
     box.appendChild(el("div", "notice notice-info",
-      "Offline mode: the server could not be reached, so this result was worked " +
-      "out in your browser using the same model."));
+      "This result was worked out in your browser using the same model as the " +
+      "server."));
 
 
     var photoSection = el("section", "section");
@@ -412,14 +411,7 @@
     var form = document.getElementById("diseaseForm");
     if (!form) return;
 
-
-    fetch("/api/session", { method: "GET", cache: "no-store" })
-      .catch(function () { serverReachable = false; });
-
     form.addEventListener("submit", function (event) {
-
-
-      if (serverReachable) return;
       event.preventDefault();
       runOffline(form);
     });
