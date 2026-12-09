@@ -1,0 +1,31 @@
+{
+  "generated_at_utc": "2026-12-08T06:26:18+00:00",
+  "note": "Measured on CPU on this machine; compare relatively, not absolutely.",
+  "image_size": [
+    224,
+    224
+  ],
+  "runs": 30,
+  "warmup_runs": 3,
+  "results": [
+    {
+      "model": "pytorch",
+      "status": "ok",
+      "file": "disease_mobilenetv2.pt",
+      "file_size_mb": 9.22,
+      "load_time_ms": 108.25,
+      "avg_latency_ms": 13.28,
+      "runs": 30,
+      "n_classes": 17
+    },
+    {
+      "model": "onnx",
+      "status": "ok",
+      "file": "disease_mobilenetv2.onnx",
+      "file_size_mb": 8.96,
+      "load_time_ms": 108.46,
+      "avg_latency_ms": 2.64,
+      "runs": 30
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block title %}History - Smart Agriculture Assistant{% endblock %}
+
+{% block content %}
+<div class="page-head">
+  <h1>Your history</h1>
+  <p>Every crop recommendation and disease check you generated while logged in.</p>
+</div>
+
+<div class="btn-row" style="margin-top:0">
+  <a class="btn {{ 'btn-outline' if kind != 'all' }}" href="{{ url_for('history', kind='all') }}">All</a>
+  <a class="btn {{ 'btn-outline' if kind != 'crop' }}" href="{{ url_for('history', kind='crop') }}">Crop results</a>
+  <a class="btn {{ 'btn-outline' if kind != 'disease' }}" href="{{ url_for('history', kind='disease') }}">Disease results</a>
+</div>
+
+{% if records %}
+  <div class="table-wrap mt-2">
+    <table>
+      <thead>
+        <tr>
+          <th>Type</th>
+          <th>Result</th>
+          <th>Details</th>
+          <th>Saved at (UTC)</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for item in records %}
+          <tr>
+            <td>{{ "Crop" if item.kind == "crop" else "Disease" }}</td>
+            <td>{{ item.title }}</td>
+            <td>{{ item.summary }}</td>
+            <td class="nowrap">{{ item.created_at }}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <p class="muted small">
+    Showing {{ records | length }} record(s). The newest result is at the top.
+  </p>
+{% else %}
+  <div class="notice notice-info mt-2">
+    Nothing saved yet for this filter. Run a prediction while logged in and it
+    will appear here.
+  </div>
+{% endif %}
+
+<div class="btn-row">
+  <a class="btn btn-outline" href="{{ url_for('dashboard') }}">Back to Dashboard</a>
+</div>
+
+{% endblock %}

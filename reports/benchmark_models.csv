@@ -1,0 +1,3 @@
+model,status,file,file_size_mb,load_time_ms,avg_latency_ms,runs,n_classes
+pytorch,ok,disease_mobilenetv2.pt,9.22,108.25,13.28,30,17
+onnx,ok,disease_mobilenetv2.onnx,8.96,108.46,2.64,30,

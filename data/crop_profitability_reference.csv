@@ -1,0 +1,63 @@
+crop,display_name,commodity,yield_quintal_per_acre,cost_per_acre_rs
+apple,Apple,,40,60000
+arecanut,Arecanut (Supari),Arecanut(Betelnut/Supari),20,90000
+bajra,Bajra (Pearl Millet),Bajra(Pearl Millet/Cumbu),8,12000
+banana,Banana,Banana,250,90000
+barley,Barley,Barley(Jau),16,14000
+blackgram,Black Gram (Urad),Black Gram(Urd Beans)(Whole),5,11000
+blackpepper,Black Pepper,Black pepper,15,80000
+bottlegourd,Bottle Gourd,Bottle gourd,90,30000
+brinjal,Brinjal (Eggplant),Brinjal,90,40000
+cabbage,Cabbage,Cabbage,120,40000
+carrot,Carrot,Carrot,100,40000
+castor,Castor,Castor Seed,8,14000
+cauliflower,Cauliflower,Cauliflower,90,42000
+chickpea,Chickpea (Chana),Bengal Gram(Gram)(Whole),8,14000
+chilli,Chilli,Green Chilli,30,40000
+coconut,Coconut,Coconut,45,35000
+coffee,Coffee,,5,45000
+cotton,Cotton,Cotton,8,28000
+cowpea,Cowpea (Lobia),Cowpea(Lobia/Karamani),6,11000
+foxtailmillet,Foxtail Millet,Foxtail Millet(Navane),8,10000
+garlic,Garlic,Garlic,40,55000
+ginger,Ginger,Ginger(Green),60,70000
+grapes,Grapes,Grapes,110,100000
+groundnut,Groundnut,Groundnut,10,20000
+guava,Guava,Guava,100,45000
+horsegram,Horse Gram (Kulthi),Kulthi(Horse Gram),5,9000
+jute,Jute,,12,17000
+kidneybeans,Kidney Beans (Rajma),,8,22000
+lentil,Lentil (Masur),Lentil(Masur)(Whole),6,13000
+linseed,Linseed,Linseed,5,11000
+maize,Maize,Maize,20,17000
+mango,Mango,Mango,60,45000
+mothbeans,Moth Beans,,4,9000
+mungbean,Mung Bean (Moong),Green Gram(Moong)(Whole),5,11000
+muskmelon,Muskmelon,Karbuja(Musk Melon),90,35000
+mustard,Mustard,Mustard,7,13000
+niger,Niger (Ramtil),Niger Seed(Ramtil),4,9000
+okra,Okra (Bhindi),Bhindi(Ladies Finger),50,35000
+onion,Onion,Onion,100,40000
+orange,Orange,Orange,80,45000
+papaya,Papaya,Papaya,200,70000
+pea,Pea,Peas(Dry),16,18000
+pigeonpeas,Pigeon Peas (Tur),Red gram/Arhar/Tur(whole),8,16000
+pomegranate,Pomegranate,Pomegranate,80,65000
+potato,Potato,Potato,90,35000
+radish,Radish,Raddish,90,35000
+ragi,Ragi (Finger Millet),Ragi(Finger Millet),12,12000
+rice,Rice,Rice,22,24000
+safflower,Safflower,Safflower,6,12000
+sesame,Sesame (Til),"Sesamum(Sesame,Gingelly,Til)",4,11000
+sorghum,Sorghum (Jowar),Jowar(Sorghum),10,13000
+soybean,Soybean,Soyabean,10,16000
+spinach,Spinach,Spinach,60,30000
+sugarcane,Sugarcane,,320,50000
+sunflower,Sunflower,Sunflower/Sunflower Seed,8,15000
+sweetpotato,Sweet Potato,Sweet Potato,80,30000
+tapioca,Tapioca,Tapioca,120,35000
+tomato,Tomato,Tomato,100,45000
+tur,Tur (Arhar),Red gram/Arhar/Tur(whole),8,16000
+turmeric,Turmeric,Turmeric,80,65000
+watermelon,Watermelon,,140,40000
+wheat,Wheat,Wheat,18,19000

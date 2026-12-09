@@ -1,0 +1,310 @@
+{% extends "base.html" %}
+{% block title %}Crop Recommendation - Smart Agriculture Assistant{% endblock %}
+
+{% block content %}
+<div class="page-head">
+  <h1>Crop Recommendation</h1>
+</div>
+
+{% if not options.ready %}
+  <div class="notice notice-error">
+    <strong>The crop model is not available yet.</strong>
+    Run <code>python training/prepare_data.py</code> and then
+    <code>python training/train_crop_model.py</code>, and restart the app.
+  </div>
+{% endif %}
+
+
+<div class="card">
+  <form method="post" id="cropForm" action="{{ url_for('crop_recommendation_page') }}">
+
+    <fieldset>
+      <legend>Location, soil and season</legend>
+      <div class="grid">
+
+        <div class="field">
+          <label for="State">State</label>
+          <select id="State" name="State" required>
+            <option value="">-- choose --</option>
+            {% for value in options.states %}
+              <option value="{{ value }}" {{ 'selected' if form_values.get('State') == value }}>{{ value }}</option>
+            {% endfor %}
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="Soil_Type">Soil type</label>
+          <select id="Soil_Type" name="Soil_Type" required>
+            <option value="">-- choose --</option>
+            {% for value in options.soil_types %}
+              <option value="{{ value }}" {{ 'selected' if form_values.get('Soil_Type') == value }}>{{ value }}</option>
+            {% endfor %}
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="Soil_Texture">Soil texture</label>
+          <select id="Soil_Texture" name="Soil_Texture" required>
+            <option value="">-- choose --</option>
+            {% for value in options.soil_textures %}
+              <option value="{{ value }}" {{ 'selected' if form_values.get('Soil_Texture') == value }}>{{ value }}</option>
+            {% endfor %}
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="Season">Season</label>
+          <select id="Season" name="Season" required>
+            <option value="">-- choose --</option>
+            {% for value in options.seasons %}
+              <option value="{{ value }}" {{ 'selected' if form_values.get('Season') == value }}>{{ value }}</option>
+            {% endfor %}
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="Irrigation">Irrigation available</label>
+          <select id="Irrigation" name="Irrigation" required>
+            <option value="">-- choose --</option>
+            {% for value in options.irrigation_options %}
+              <option value="{{ value }}" {{ 'selected' if form_values.get('Irrigation') == value }}>{{ value }}</option>
+            {% endfor %}
+          </select>
+        </div>
+
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Soil test and climate values</legend>
+      <div class="grid">
+
+        {% set numeric_fields = [
+          ('N', 'Nitrogen (N)', 'kg/ha'),
+          ('P', 'Phosphorus (P)', 'kg/ha'),
+          ('K', 'Potassium (K)', 'kg/ha'),
+          ('Temperature_C', 'Temperature', 'degC'),
+          ('Humidity_%', 'Humidity', '%'),
+          ('pH', 'Soil pH', ''),
+          ('Rainfall_mm', 'Rainfall', 'mm'),
+          ('Elevation_m', 'Elevation', 'm')
+        ] %}
+
+        {% for key, label, unit in numeric_fields %}
+          {% set info = options.ranges.get(key, {}) %}
+          <div class="field">
+            <label for="{{ key }}">
+              {{ label }}{% if unit %} <span class="hint">({{ unit }})</span>{% endif %}
+            </label>
+            <input type="number" step="0.01" id="{{ key }}" name="{{ key }}" required
+                   value="{{ form_values.get(key) or info.get('median', '') }}"
+                   min="{{ info.get('min', '') }}" max="{{ info.get('max', '') }}" />
+          </div>
+        {% endfor %}
+
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Extra farm details (recorded, but not used by the model)</legend>
+      <div class="grid">
+        <div class="field">
+          <label for="district">District or village</label>
+          <input type="text" id="district" name="district" value="{{ form_values.get('district', '') }}" />
+        </div>
+
+        <div class="field">
+          <label for="Previous_Crop">Previous crop</label>
+          <select id="Previous_Crop" name="Previous_Crop">
+            <option value="">-- choose --</option>
+            {% for value in options.previous_crops %}
+              <option value="{{ value }}" {{ 'selected' if form_values.get('Previous_Crop') == value }}>{{ value }}</option>
+            {% endfor %}
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="Crop_Rotation_History">Crop rotation history</label>
+          <select id="Crop_Rotation_History" name="Crop_Rotation_History">
+            <option value="">-- choose --</option>
+            {% for value in options.crop_rotations %}
+              <option value="{{ value }}" {{ 'selected' if form_values.get('Crop_Rotation_History') == value }}>{{ value }}</option>
+            {% endfor %}
+          </select>
+        </div>
+      </div>
+    </fieldset>
+
+    <div class="form-actions">
+      <button type="submit" class="btn" {{ 'disabled' if not options.ready }}>Recommend a crop</button>
+    </div>
+  </form>
+</div>
+
+
+<div id="offlineCropResult"></div>
+
+
+{% if result %}
+
+  {% if not result.ok %}
+    <div class="notice notice-error">
+      <strong>Could not produce a recommendation.</strong> {{ result.error }}
+    </div>
+  {% else %}
+
+    {% if result.warning %}
+      <div class="notice notice-warn">{{ result.warning }}</div>
+    {% endif %}
+
+    <div class="card card-highlight">
+      <h2 style="margin-bottom:0.3rem">{{ 'Best available option' if result.suitability.fit == 'poor' else 'Recommended crop' }}: {{ result.recommended.crop }}</h2>
+      <p style="margin-bottom:0.4rem">
+        Model confidence: <strong>{{ "%.1f"|format(result.recommended.confidence * 100) }}%</strong>
+      </p>
+      {% set fit_labels = {'good': 'Good fit', 'fair': 'Fair fit', 'poor': 'Weak fit', 'unknown': 'Not enough data'} %}
+      <p style="margin-bottom:0">
+        Agronomic fit: <strong>{{ fit_labels.get(result.suitability.fit, result.suitability.fit) }}</strong>
+      </p>
+    </div>
+
+
+    {% if result.suitability.reasons %}
+    <div class="notice notice-warn">
+      <strong>Agronomic notes for {{ result.recommended.crop }}:</strong>
+      <ul style="margin:0.4rem 0 0 1.1rem">
+        {% for reason in result.suitability.reasons %}
+          <li>{{ reason }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% endif %}
+
+
+    {% set explain = result.explanations %}
+    {% if explain and explain['items'] %}
+    <section class="section">
+      <h2>Why this crop</h2>
+      {% if explain['summary'] %}<p>{{ explain['summary'] }}</p>{% endif %}
+      {% for item in explain['items'] %}
+        <div class="bar-row">
+          <span class="bar-label">{{ item.label }}</span>
+          <span class="bar-track">
+            <span class="bar-fill {{ 'bar-supports' if item.supports else 'bar-against' }}"
+                  style="width: {{ item.bar_pct }}%"></span>
+          </span>
+          <span class="bar-value {{ 'positive' if item.supports else 'negative' }}">
+            {{ '+' if item.supports else '-' }}{{ item.impact_abs }}%
+          </span>
+        </div>
+        <p class="explain-detail">
+          you entered {{ item.value }} &mdash; typical value is {{ item.reference }}
+        </p>
+      {% endfor %}
+      <p class="muted small">{{ explain['method'] }}</p>
+    </section>
+    {% endif %}
+
+
+    <section class="section">
+      <h2>Other options the model considered</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Crop</th><th>Confidence</th><th>Agronomic fit</th></tr></thead>
+          <tbody>
+            {% for item in result.alternatives %}
+              <tr>
+                <td>{{ item.crop }}</td>
+                <td>{{ "%.1f"|format(item.confidence * 100) }}%</td>
+                <td>{{ fit_labels.get(item.fit, item.fit) }}</td>
+              </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+
+    {% if result.profit_ranking %}
+    <section class="section">
+      <h2>Expected profit</h2>
+      <div class="table-wrap" data-profit-table>
+        <table>
+          <thead>
+            <tr>
+              <th>Crop</th><th>Price (Rs./qtl)</th><th>Yield (qtl/acre)</th>
+              <th>Cost (Rs./acre)</th><th>Profit (Rs./acre)</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for item in result.profit_ranking %}
+              <tr data-crop="{{ item.crop }}">
+                <td>{{ item.name }}</td>
+                {% if item.has_price %}
+                  <td data-price>{{ "%.0f"|format(item.price_per_quintal) }}</td>
+                  <td>{{ item.yield_quintal_per_acre }}</td>
+                  <td>{{ "%.0f"|format(item.cost_per_acre) }}</td>
+                  <td data-profit><strong>{{ "%.0f"|format(item.profit_per_acre) }}</strong></td>
+                {% else %}
+                  <td colspan="4" class="muted">No recorded market price for this crop.</td>
+                {% endif %}
+              </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </section>
+    {% endif %}
+
+  {% endif %}
+{% endif %}
+
+{% endblock %}
+
+{% block scripts %}
+{% if options.ready %}
+
+<script src="{{ url_for('static', filename='js/offline-crop.js') }}"></script>
+{% endif %}
+{% if result and result.ok and result.profit_ranking %}
+<script>
+
+(function () {
+  var table = document.querySelector('[data-profit-table]');
+  if (!table) return;
+
+  var rows = Array.prototype.slice.call(table.querySelectorAll('tr[data-crop]'));
+  var crops = [];
+  rows.forEach(function (row) {
+    if (row.querySelector('[data-price]')) crops.push(row.getAttribute('data-crop'));
+  });
+  if (!crops.length) return;
+
+  var stateBox = document.getElementById('State');
+  var state = stateBox ? stateBox.value : '';
+
+  function rupee(value) { return Math.round(value).toLocaleString('en-IN'); }
+
+  fetch('/api/live-crop-prices?crops=' + encodeURIComponent(crops.join(',')) +
+        '&state=' + encodeURIComponent(state))
+    .then(function (response) { return response.json(); })
+    .then(function (data) {
+      if (!data || !data.ok) throw new Error('bad reply');
+
+      var byCrop = {};
+      (data.rows || []).forEach(function (item) { byCrop[item.crop] = item; });
+
+      rows.forEach(function (row) {
+        var item = byCrop[row.getAttribute('data-crop')];
+        if (!item) return;
+        var priceCell = row.querySelector('[data-price]');
+        var profitCell = row.querySelector('[data-profit]');
+        if (priceCell) priceCell.textContent = rupee(item.price_per_quintal);
+        if (profitCell) profitCell.innerHTML = '<strong>' + rupee(item.profit_per_acre) + '</strong>';
+      });
+    })
+    .catch(function () {});
+})();
+</script>
+{% endif %}
+{% endblock %}

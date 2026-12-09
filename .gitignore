@@ -1,0 +1,31 @@
+# Secrets - never commit these
+.env
+.env.local
+serviceAccountKey.json
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Streamlit leftovers (old version of the project)
+.streamlit/
+
+# Temporary uploads / generated files
+uploads/
+temp/
+*.log
+
+# The website's own database (login accounts, farm profiles, saved results) -
+# private to this machine, created at runtime.
+data/agriculture.db
+
+# Large raw datasets - kept outside the repository on purpose
+data/raw/
+
+# Pre-trained ImageNet weights downloaded by torchvision during training.
+# They are re-downloaded automatically, so there is no need to commit them.
+.torch-cache/

@@ -1,0 +1,2475 @@
+{
+  "n": {
+    "N": {
+      "min": 0,
+      "max": 1000
+    },
+    "P": {
+      "min": 0,
+      "max": 300
+    },
+    "K": {
+      "min": 0,
+      "max": 1000
+    },
+    "Temperature_C": {
+      "min": 0,
+      "max": 50
+    },
+    "Humidity_%": {
+      "min": 0,
+      "max": 100
+    },
+    "pH": {
+      "min": 3.0,
+      "max": 10.0
+    },
+    "Rainfall_mm": {
+      "min": 0,
+      "max": 600
+    },
+    "Elevation_m": {
+      "min": 0,
+      "max": 4000
+    }
+  },
+  "options": {
+    "State": [
+      "Andhra Pradesh",
+      "Assam",
+      "Bihar",
+      "Chhattisgarh",
+      "Gujarat",
+      "Haryana",
+      "Himachal Pradesh",
+      "Jharkhand",
+      "Karnataka",
+      "Kerala",
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Odisha",
+      "Punjab",
+      "Rajasthan",
+      "Tamil Nadu",
+      "Telangana",
+      "Uttar Pradesh",
+      "Uttarakhand",
+      "West Bengal"
+    ],
+    "Soil_Type": [
+      "Alluvial",
+      "Arid/Desert",
+      "Black (Regur)",
+      "Laterite",
+      "Loamy",
+      "Mountain",
+      "Red"
+    ],
+    "Soil_Texture": [
+      "Clay Loam",
+      "Clayey",
+      "Loamy",
+      "Sandy",
+      "Sandy Loam",
+      "Silty Loam"
+    ],
+    "Season": [
+      "Kharif",
+      "Rabi",
+      "Zaid (Summer)"
+    ],
+    "Irrigation": [
+      "No",
+      "Partial",
+      "Yes"
+    ]
+  },
+  "classes": [
+    "apple",
+    "arecanut",
+    "bajra",
+    "banana",
+    "barley",
+    "blackgram",
+    "blackpepper",
+    "bottlegourd",
+    "brinjal",
+    "cabbage",
+    "carrot",
+    "castor",
+    "cauliflower",
+    "chickpea",
+    "chilli",
+    "coconut",
+    "coffee",
+    "cotton",
+    "cowpea",
+    "foxtailmillet",
+    "garlic",
+    "ginger",
+    "grapes",
+    "groundnut",
+    "guava",
+    "horsegram",
+    "jute",
+    "kidneybeans",
+    "lentil",
+    "linseed",
+    "maize",
+    "mango",
+    "mothbeans",
+    "mungbean",
+    "muskmelon",
+    "mustard",
+    "niger",
+    "okra",
+    "onion",
+    "orange",
+    "papaya",
+    "pea",
+    "pigeonpeas",
+    "pomegranate",
+    "potato",
+    "radish",
+    "ragi",
+    "rice",
+    "safflower",
+    "sesame",
+    "sorghum",
+    "soybean",
+    "spinach",
+    "sugarcane",
+    "sunflower",
+    "sweetpotato",
+    "tapioca",
+    "tomato",
+    "tur",
+    "turmeric",
+    "watermelon",
+    "wheat"
+  ],
+  "rainfall_by_state": {
+    "Andhra Pradesh": 103.4,
+    "Assam": 130.4,
+    "Bihar": 100.6,
+    "Chhattisgarh": 93.2,
+    "Gujarat": 99.4,
+    "Haryana": 91.6,
+    "Himachal Pradesh": 92.7,
+    "Jharkhand": 98.6,
+    "Karnataka": 110.1,
+    "Kerala": 137.1,
+    "Madhya Pradesh": 94.2,
+    "Maharashtra": 96.2,
+    "Odisha": 109.7,
+    "Punjab": 94.8,
+    "Rajasthan": 69.5,
+    "Tamil Nadu": 114.9,
+    "Telangana": 104.3,
+    "Uttar Pradesh": 87.5,
+    "Uttarakhand": 91.7,
+    "West Bengal": 102.3
+  },
+  "reference": {
+    "N": 61.0,
+    "P": 46.0,
+    "K": 38.0,
+    "Temperature_C": 24.8,
+    "Humidity_%": 68.5,
+    "pH": 6.55,
+    "Rainfall_mm": 85.3,
+    "Elevation_m": 290.0,
+    "State": "Maharashtra",
+    "Soil_Type": "Alluvial",
+    "Soil_Texture": "Loamy",
+    "Season": "Kharif",
+    "Irrigation": "Yes"
+  },
+  "suitability": {
+    "rules": {
+      "apple": {
+        "states": [
+          "Himachal Pradesh",
+          "Uttarakhand"
+        ],
+        "seasons": [
+          "Kharif"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Loamy",
+          "Mountain"
+        ],
+        "soil_textures": [
+          "Loamy",
+          "Sandy Loam",
+          "Silty Loam"
+        ],
+        "rainfall": [
+          77.81,
+          147.5
+        ],
+        "ph": [
+          4.96,
+          6.54
+        ],
+        "temperature": [
+          18.14,
+          26.1
+        ]
+      },
+      "arecanut": {
+        "states": [
+          "Assam",
+          "Karnataka",
+          "Kerala"
+        ],
+        "seasons": [
+          "Kharif"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Laterite",
+          "Red"
+        ],
+        "soil_textures": [
+          "Clay Loam",
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          116.77,
+          234.84
+        ],
+        "ph": [
+          5.48,
+          7.01
+        ],
+        "temperature": [
+          20.17,
+          32.53
+        ]
+      },
+      "bajra": {
+        "states": [
+          "Gujarat",
+          "Haryana",
+          "Rajasthan",
+          "Uttar Pradesh"
+        ],
+        "seasons": [
+          "Kharif",
+          "Zaid (Summer)"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Arid/Desert",
+          "Loamy",
+          "Red"
+        ],
+        "soil_textures": [
+          "Loamy",
+          "Sandy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          31.73,
+          91.04
+        ],
+        "ph": [
+          6.27,
+          8.11
+        ],
+        "temperature": [
+          25.69,
+          35.37
+        ]
+      },
+      "banana": {
+        "states": [
+          "Andhra Pradesh",
+          "Assam",
+          "Bihar",
+          "Gujarat",
+          "Karnataka",
+          "Kerala",
+          "Maharashtra",
+          "Odisha",
+          "Tamil Nadu",
+          "Telangana",
+          "West Bengal"
+        ],
+        "seasons": [
+          "Kharif",
+          "Rabi"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Laterite",
+          "Loamy",
+          "Red"
+        ],
+        "soil_textures": [
+          "Clay Loam",
+          "Loamy",
+          "Silty Loam"
+        ],
+        "rainfall": [
+          69.28,
+          158.1
+        ],
+        "ph": [
+          5.35,
+          6.58
+        ],
+        "temperature": [
+          22.63,
+          30.67
+        ]
+      },
+      "barley": {
+        "states": [
+          "Haryana",
+          "Himachal Pradesh",
+          "Punjab",
+          "Rajasthan",
+          "Uttar Pradesh",
+          "Uttarakhand"
+        ],
+        "seasons": [
+          "Rabi"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Arid/Desert",
+          "Loamy"
+        ],
+        "soil_textures": [
+          "Clay Loam",
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          18.66,
+          60.71
+        ],
+        "ph": [
+          6.2,
+          8.14
+        ],
+        "temperature": [
+          10.1,
+          25.38
+        ]
+      },
+      "blackgram": {
+        "states": [
+          "Andhra Pradesh",
+          "Chhattisgarh",
+          "Jharkhand",
+          "Odisha"
+        ],
+        "seasons": [
+          "Kharif",
+          "Rabi"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Black (Regur)",
+          "Red"
+        ],
+        "soil_textures": [
+          "Clay Loam",
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          46.01,
+          87.89
+        ],
+        "ph": [
+          6.11,
+          7.68
+        ],
+        "temperature": [
+          24.73,
+          30.4
+        ]
+      },
+      "blackpepper": {
+        "states": [
+          "Assam",
+          "Karnataka",
+          "Kerala",
+          "Tamil Nadu"
+        ],
+        "seasons": [
+          "Kharif"
+        ],
+        "soil_types": [
+          "Laterite",
+          "Red"
+        ],
+        "soil_textures": [
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          115.17,
+          244.85
+        ],
+        "ph": [
+          5.43,
+          7.04
+        ],
+        "temperature": [
+          21.6,
+          32.18
+        ]
+      },
+      "bottlegourd": {
+        "states": [
+          "Andhra Pradesh",
+          "Himachal Pradesh",
+          "Kerala",
+          "Tamil Nadu",
+          "Uttarakhand",
+          "West Bengal"
+        ],
+        "seasons": [
+          "Kharif",
+          "Zaid (Summer)"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Loamy",
+          "Red"
+        ],
+        "soil_textures": [
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          37.0,
+          110.24
+        ],
+        "ph": [
+          5.96,
+          7.51
+        ],
+        "temperature": [
+          21.79,
+          35.38
+        ]
+      },
+      "brinjal": {
+        "states": [
+          "Andhra Pradesh",
+          "Bihar",
+          "Chhattisgarh",
+          "Gujarat",
+          "Haryana",
+          "Jharkhand",
+          "Kerala",
+          "Madhya Pradesh",
+          "Maharashtra",
+          "Odisha",
+          "Punjab",
+          "Rajasthan",
+          "Tamil Nadu",
+          "Telangana",
+          "Uttar Pradesh",
+          "West Bengal"
+        ],
+        "seasons": [
+          "Kharif",
+          "Zaid (Summer)"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Laterite",
+          "Red"
+        ],
+        "soil_textures": [
+          "Loamy",
+          "Sandy Loam",
+          "Silty Loam"
+        ],
+        "rainfall": [
+          44.54,
+          121.41
+        ],
+        "ph": [
+          5.95,
+          7.57
+        ],
+        "temperature": [
+          19.57,
+          32.48
+        ]
+      },
+      "cabbage": {
+        "states": [
+          "Assam",
+          "Bihar",
+          "Haryana",
+          "Himachal Pradesh",
+          "Jharkhand",
+          "Madhya Pradesh",
+          "Odisha",
+          "Punjab",
+          "Uttar Pradesh",
+          "Uttarakhand",
+          "West Bengal"
+        ],
+        "seasons": [
+          "Kharif",
+          "Rabi"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Loamy",
+          "Mountain",
+          "Red"
+        ],
+        "soil_textures": [
+          "Loamy",
+          "Sandy Loam",
+          "Silty Loam"
+        ],
+        "rainfall": [
+          33.67,
+          91.3
+        ],
+        "ph": [
+          6.03,
+          7.57
+        ],
+        "temperature": [
+          12.06,
+          24.54
+        ]
+      },
+      "carrot": {
+        "states": [
+          "Himachal Pradesh",
+          "Punjab",
+          "Uttar Pradesh",
+          "Uttarakhand"
+        ],
+        "seasons": [
+          "Rabi",
+          "Zaid (Summer)"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Loamy"
+        ],
+        "soil_textures": [
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          27.74,
+          81.28
+        ],
+        "ph": [
+          6.06,
+          7.05
+        ],
+        "temperature": [
+          9.68,
+          23.67
+        ]
+      },
+      "castor": {
+        "states": [
+          "Gujarat",
+          "Rajasthan",
+          "Telangana"
+        ],
+        "seasons": [
+          "Kharif"
+        ],
+        "soil_types": [
+          "Arid/Desert",
+          "Black (Regur)",
+          "Red"
+        ],
+        "soil_textures": [
+          "Clayey",
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          48.74,
+          115.9
+        ],
+        "ph": [
+          5.96,
+          7.99
+        ],
+        "temperature": [
+          19.3,
+          32.49
+        ]
+      },
+      "cauliflower": {
+        "states": [
+          "Assam",
+          "Bihar",
+          "Haryana",
+          "Himachal Pradesh",
+          "Jharkhand",
+          "Madhya Pradesh",
+          "Odisha",
+          "Punjab",
+          "Uttar Pradesh",
+          "Uttarakhand",
+          "West Bengal"
+        ],
+        "seasons": [
+          "Kharif",
+          "Rabi"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Loamy",
+          "Red"
+        ],
+        "soil_textures": [
+          "Loamy",
+          "Sandy Loam",
+          "Silty Loam"
+        ],
+        "rainfall": [
+          26.97,
+          94.56
+        ],
+        "ph": [
+          5.89,
+          7.55
+        ],
+        "temperature": [
+          11.39,
+          24.31
+        ]
+      },
+      "chickpea": {
+        "states": [
+          "Bihar",
+          "Chhattisgarh",
+          "Haryana",
+          "Madhya Pradesh",
+          "Rajasthan",
+          "Uttar Pradesh"
+        ],
+        "seasons": [
+          "Rabi"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Black (Regur)",
+          "Loamy"
+        ],
+        "soil_textures": [
+          "Clay Loam",
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          47.11,
+          109.39
+        ],
+        "ph": [
+          6.46,
+          8.17
+        ],
+        "temperature": [
+          13.89,
+          23.61
+        ]
+      },
+      "chilli": {
+        "states": [
+          "Andhra Pradesh",
+          "Assam",
+          "Gujarat",
+          "Himachal Pradesh",
+          "Jharkhand",
+          "Karnataka",
+          "Kerala",
+          "Maharashtra",
+          "Odisha",
+          "Rajasthan",
+          "Tamil Nadu",
+          "Telangana",
+          "Uttarakhand",
+          "West Bengal"
+        ],
+        "seasons": [
+          "Kharif",
+          "Rabi"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Black (Regur)",
+          "Red"
+        ],
+        "soil_textures": [
+          "Clay Loam",
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          44.3,
+          126.06
+        ],
+        "ph": [
+          6.07,
+          7.55
+        ],
+        "temperature": [
+          19.81,
+          31.36
+        ]
+      },
+      "coconut": {
+        "states": [
+          "Assam",
+          "Karnataka",
+          "Kerala",
+          "Odisha",
+          "Tamil Nadu",
+          "West Bengal"
+        ],
+        "seasons": [
+          "Kharif",
+          "Rabi"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Laterite",
+          "Red"
+        ],
+        "soil_textures": [
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          91.81,
+          216.79
+        ],
+        "ph": [
+          5.43,
+          6.58
+        ],
+        "temperature": [
+          24.83,
+          29.9
+        ]
+      },
+      "coffee": {
+        "states": [
+          "Karnataka",
+          "Kerala",
+          "Tamil Nadu"
+        ],
+        "seasons": [
+          "Kharif"
+        ],
+        "soil_types": [
+          "Laterite",
+          "Red"
+        ],
+        "soil_textures": [
+          "Clay Loam",
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          121.45,
+          206.8
+        ],
+        "ph": [
+          5.93,
+          7.87
+        ],
+        "temperature": [
+          20.26,
+          30.14
+        ]
+      },
+      "cotton": {
+        "states": [
+          "Andhra Pradesh",
+          "Gujarat",
+          "Haryana",
+          "Karnataka",
+          "Madhya Pradesh",
+          "Maharashtra",
+          "Punjab",
+          "Rajasthan",
+          "Tamil Nadu",
+          "Telangana"
+        ],
+        "seasons": [
+          "Kharif"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Black (Regur)",
+          "Red"
+        ],
+        "soil_textures": [
+          "Clay Loam",
+          "Clayey",
+          "Loamy"
+        ],
+        "rainfall": [
+          58.52,
+          107.52
+        ],
+        "ph": [
+          6.14,
+          7.61
+        ],
+        "temperature": [
+          19.0,
+          28.5
+        ]
+      },
+      "cowpea": {
+        "states": [
+          "Andhra Pradesh",
+          "Chhattisgarh",
+          "Jharkhand",
+          "Karnataka",
+          "Kerala",
+          "Maharashtra",
+          "Odisha",
+          "Tamil Nadu",
+          "Telangana"
+        ],
+        "seasons": [
+          "Kharif",
+          "Zaid (Summer)"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Red"
+        ],
+        "soil_textures": [
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          40.08,
+          110.85
+        ],
+        "ph": [
+          6.04,
+          7.51
+        ],
+        "temperature": [
+          21.94,
+          34.66
+        ]
+      },
+      "foxtailmillet": {
+        "states": [
+          "Chhattisgarh",
+          "Karnataka",
+          "Maharashtra"
+        ],
+        "seasons": [
+          "Kharif"
+        ],
+        "soil_types": [
+          "Laterite",
+          "Red"
+        ],
+        "soil_textures": [
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          27.4,
+          85.81
+        ],
+        "ph": [
+          5.54,
+          7.47
+        ],
+        "temperature": [
+          22.91,
+          34.35
+        ]
+      },
+      "garlic": {
+        "states": [
+          "Gujarat",
+          "Himachal Pradesh",
+          "Madhya Pradesh",
+          "Rajasthan",
+          "Uttarakhand"
+        ],
+        "seasons": [
+          "Rabi"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Black (Regur)",
+          "Loamy"
+        ],
+        "soil_textures": [
+          "Clay Loam",
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          20.13,
+          60.68
+        ],
+        "ph": [
+          5.92,
+          7.51
+        ],
+        "temperature": [
+          11.15,
+          25.82
+        ]
+      },
+      "ginger": {
+        "states": [
+          "Assam",
+          "Himachal Pradesh",
+          "Kerala",
+          "Uttarakhand"
+        ],
+        "seasons": [
+          "Kharif"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Laterite",
+          "Red"
+        ],
+        "soil_textures": [
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          96.99,
+          203.28
+        ],
+        "ph": [
+          5.44,
+          6.95
+        ],
+        "temperature": [
+          19.74,
+          30.2
+        ]
+      },
+      "grapes": {
+        "states": [
+          "Karnataka",
+          "Maharashtra"
+        ],
+        "seasons": [
+          "Rabi",
+          "Zaid (Summer)"
+        ],
+        "soil_types": [
+          "Black (Regur)",
+          "Red"
+        ],
+        "soil_textures": [
+          "Clay Loam",
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          40.28,
+          109.28
+        ],
+        "ph": [
+          5.47,
+          6.69
+        ],
+        "temperature": [
+          19.25,
+          29.12
+        ]
+      },
+      "groundnut": {
+        "states": [
+          "Andhra Pradesh",
+          "Bihar",
+          "Chhattisgarh",
+          "Gujarat",
+          "Jharkhand",
+          "Karnataka",
+          "Madhya Pradesh",
+          "Maharashtra",
+          "Odisha",
+          "Punjab",
+          "Rajasthan",
+          "Tamil Nadu",
+          "Telangana",
+          "Uttar Pradesh",
+          "West Bengal"
+        ],
+        "seasons": [
+          "Kharif",
+          "Rabi",
+          "Zaid (Summer)"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Arid/Desert",
+          "Loamy",
+          "Red"
+        ],
+        "soil_textures": [
+          "Loamy",
+          "Sandy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          62.17,
+          124.08
+        ],
+        "ph": [
+          5.44,
+          6.93
+        ],
+        "temperature": [
+          22.16,
+          31.37
+        ]
+      },
+      "guava": {
+        "states": [
+          "Gujarat",
+          "Haryana",
+          "Karnataka",
+          "Madhya Pradesh",
+          "Punjab",
+          "Tamil Nadu",
+          "Uttar Pradesh"
+        ],
+        "seasons": [
+          "Kharif",
+          "Rabi"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Loamy",
+          "Red"
+        ],
+        "soil_textures": [
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          52.01,
+          153.53
+        ],
+        "ph": [
+          5.86,
+          7.61
+        ],
+        "temperature": [
+          20.28,
+          34.91
+        ]
+      },
+      "horsegram": {
+        "states": [
+          "Chhattisgarh",
+          "Karnataka",
+          "Odisha",
+          "Tamil Nadu"
+        ],
+        "seasons": [
+          "Kharif",
+          "Rabi"
+        ],
+        "soil_types": [
+          "Laterite",
+          "Red"
+        ],
+        "soil_textures": [
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          26.91,
+          92.49
+        ],
+        "ph": [
+          5.97,
+          7.37
+        ],
+        "temperature": [
+          22.02,
+          31.35
+        ]
+      },
+      "jute": {
+        "states": [
+          "Assam",
+          "Bihar",
+          "Odisha",
+          "West Bengal"
+        ],
+        "seasons": [
+          "Kharif"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Loamy",
+          "Red"
+        ],
+        "soil_textures": [
+          "Clay Loam",
+          "Loamy",
+          "Silty Loam"
+        ],
+        "rainfall": [
+          133.25,
+          235.85
+        ],
+        "ph": [
+          5.76,
+          7.44
+        ],
+        "temperature": [
+          21.81,
+          28.89
+        ]
+      },
+      "kidneybeans": {
+        "states": [
+          "Himachal Pradesh",
+          "Punjab",
+          "Uttarakhand"
+        ],
+        "seasons": [
+          "Kharif",
+          "Rabi"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Loamy",
+          "Mountain"
+        ],
+        "soil_textures": [
+          "Loamy",
+          "Sandy Loam",
+          "Silty Loam"
+        ],
+        "rainfall": [
+          62.32,
+          130.59
+        ],
+        "ph": [
+          4.99,
+          6.38
+        ],
+        "temperature": [
+          12.97,
+          20.53
+        ]
+      },
+      "lentil": {
+        "states": [
+          "Assam",
+          "Bihar",
+          "Uttar Pradesh",
+          "West Bengal"
+        ],
+        "seasons": [
+          "Rabi"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Loamy"
+        ],
+        "soil_textures": [
+          "Clay Loam",
+          "Loamy",
+          "Silty Loam"
+        ],
+        "rainfall": [
+          20.9,
+          69.9
+        ],
+        "ph": [
+          6.12,
+          7.56
+        ],
+        "temperature": [
+          18.11,
+          30.25
+        ]
+      },
+      "linseed": {
+        "states": [
+          "Chhattisgarh",
+          "Jharkhand",
+          "Madhya Pradesh"
+        ],
+        "seasons": [
+          "Rabi"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Black (Regur)",
+          "Loamy"
+        ],
+        "soil_textures": [
+          "Clay Loam",
+          "Loamy"
+        ],
+        "rainfall": [
+          27.99,
+          71.34
+        ],
+        "ph": [
+          5.91,
+          7.61
+        ],
+        "temperature": [
+          11.32,
+          25.84
+        ]
+      },
+      "maize": {
+        "states": [
+          "Andhra Pradesh",
+          "Assam",
+          "Bihar",
+          "Chhattisgarh",
+          "Haryana",
+          "Himachal Pradesh",
+          "Jharkhand",
+          "Karnataka",
+          "Madhya Pradesh",
+          "Odisha",
+          "Punjab",
+          "Tamil Nadu",
+          "Telangana",
+          "Uttar Pradesh",
+          "Uttarakhand",
+          "West Bengal"
+        ],
+        "seasons": [
+          "Kharif",
+          "Rabi"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Black (Regur)",
+          "Loamy",
+          "Red"
+        ],
+        "soil_textures": [
+          "Clay Loam",
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          40.47,
+          134.43
+        ],
+        "ph": [
+          5.51,
+          6.91
+        ],
+        "temperature": [
+          16.75,
+          30.88
+        ]
+      },
+      "mango": {
+        "states": [
+          "Andhra Pradesh",
+          "Bihar",
+          "Gujarat",
+          "Karnataka",
+          "Kerala",
+          "Maharashtra",
+          "Tamil Nadu",
+          "Telangana",
+          "Uttar Pradesh"
+        ],
+        "seasons": [
+          "Kharif"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Laterite",
+          "Loamy",
+          "Red"
+        ],
+        "soil_textures": [
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          55.84,
+          130.74
+        ],
+        "ph": [
+          4.97,
+          6.44
+        ],
+        "temperature": [
+          26.7,
+          35.1
+        ]
+      },
+      "mothbeans": {
+        "states": [
+          "Rajasthan"
+        ],
+        "seasons": [
+          "Kharif"
+        ],
+        "soil_types": [
+          "Arid/Desert",
+          "Red"
+        ],
+        "soil_textures": [
+          "Loamy",
+          "Sandy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          26.3,
+          80.0
+        ],
+        "ph": [
+          5.77,
+          7.5
+        ],
+        "temperature": [
+          24.29,
+          32.48
+        ]
+      },
+      "mungbean": {
+        "states": [
+          "Andhra Pradesh",
+          "Bihar",
+          "Chhattisgarh",
+          "Gujarat",
+          "Odisha",
+          "West Bengal"
+        ],
+        "seasons": [
+          "Kharif",
+          "Zaid (Summer)"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Black (Regur)",
+          "Loamy",
+          "Red"
+        ],
+        "soil_textures": [
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          21.39,
+          82.71
+        ],
+        "ph": [
+          5.77,
+          7.6
+        ],
+        "temperature": [
+          22.51,
+          33.19
+        ]
+      },
+      "muskmelon": {
+        "states": [
+          "Rajasthan"
+        ],
+        "seasons": [
+          "Zaid (Summer)"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Arid/Desert",
+          "Red"
+        ],
+        "soil_textures": [
+          "Loamy",
+          "Sandy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          9.97,
+          36.73
+        ],
+        "ph": [
+          5.59,
+          6.83
+        ],
+        "temperature": [
+          25.05,
+          29.58
+        ]
+      },
+      "mustard": {
+        "states": [
+          "Assam",
+          "Bihar",
+          "Chhattisgarh",
+          "Gujarat",
+          "Haryana",
+          "Himachal Pradesh",
+          "Jharkhand",
+          "Madhya Pradesh",
+          "Odisha",
+          "Punjab",
+          "Rajasthan",
+          "Uttar Pradesh",
+          "Uttarakhand",
+          "West Bengal"
+        ],
+        "seasons": [
+          "Rabi"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Black (Regur)",
+          "Loamy"
+        ],
+        "soil_textures": [
+          "Clay Loam",
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          18.85,
+          61.45
+        ],
+        "ph": [
+          5.87,
+          7.64
+        ],
+        "temperature": [
+          9.61,
+          23.65
+        ]
+      },
+      "niger": {
+        "states": [
+          "Chhattisgarh",
+          "Jharkhand"
+        ],
+        "seasons": [
+          "Kharif"
+        ],
+        "soil_types": [
+          "Laterite",
+          "Red"
+        ],
+        "soil_textures": [
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          54.13,
+          116.2
+        ],
+        "ph": [
+          5.42,
+          7.6
+        ],
+        "temperature": [
+          20.2,
+          32.64
+        ]
+      },
+      "okra": {
+        "states": [
+          "Andhra Pradesh",
+          "Bihar",
+          "Chhattisgarh",
+          "Haryana",
+          "Jharkhand",
+          "Kerala",
+          "Madhya Pradesh",
+          "Maharashtra",
+          "Odisha",
+          "Punjab",
+          "Rajasthan",
+          "Tamil Nadu",
+          "Telangana",
+          "Uttar Pradesh",
+          "West Bengal"
+        ],
+        "seasons": [
+          "Kharif",
+          "Zaid (Summer)"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Loamy",
+          "Red"
+        ],
+        "soil_textures": [
+          "Loamy",
+          "Sandy Loam",
+          "Silty Loam"
+        ],
+        "rainfall": [
+          39.96,
+          124.52
+        ],
+        "ph": [
+          6.1,
+          7.54
+        ],
+        "temperature": [
+          22.03,
+          34.47
+        ]
+      },
+      "onion": {
+        "states": [
+          "Andhra Pradesh",
+          "Bihar",
+          "Chhattisgarh",
+          "Gujarat",
+          "Haryana",
+          "Himachal Pradesh",
+          "Jharkhand",
+          "Karnataka",
+          "Madhya Pradesh",
+          "Maharashtra",
+          "Odisha",
+          "Punjab",
+          "Rajasthan",
+          "Tamil Nadu",
+          "Telangana",
+          "Uttar Pradesh",
+          "Uttarakhand",
+          "West Bengal"
+        ],
+        "seasons": [
+          "Kharif",
+          "Rabi"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Black (Regur)",
+          "Loamy",
+          "Red"
+        ],
+        "soil_textures": [
+          "Clay Loam",
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          35.46,
+          100.96
+        ],
+        "ph": [
+          5.97,
+          7.13
+        ],
+        "temperature": [
+          19.97,
+          27.75
+        ]
+      },
+      "orange": {
+        "states": [
+          "Assam",
+          "Madhya Pradesh",
+          "Maharashtra"
+        ],
+        "seasons": [
+          "Rabi"
+        ],
+        "soil_types": [
+          "Black (Regur)",
+          "Loamy",
+          "Red"
+        ],
+        "soil_textures": [
+          "Clay Loam",
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          84.65,
+          135.69
+        ],
+        "ph": [
+          6.29,
+          7.95
+        ],
+        "temperature": [
+          16.65,
+          25.61
+        ]
+      },
+      "papaya": {
+        "states": [
+          "Assam",
+          "Gujarat",
+          "Kerala",
+          "Tamil Nadu",
+          "West Bengal"
+        ],
+        "seasons": [
+          "Kharif",
+          "Rabi"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Red"
+        ],
+        "soil_textures": [
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          120.38,
+          183.02
+        ],
+        "ph": [
+          6.42,
+          7.33
+        ],
+        "temperature": [
+          28.26,
+          39.65
+        ]
+      },
+      "pea": {
+        "states": [
+          "Assam",
+          "Bihar",
+          "Haryana",
+          "Himachal Pradesh",
+          "Jharkhand",
+          "Madhya Pradesh",
+          "Punjab",
+          "Uttar Pradesh",
+          "Uttarakhand",
+          "West Bengal"
+        ],
+        "seasons": [
+          "Rabi"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Loamy",
+          "Mountain"
+        ],
+        "soil_textures": [
+          "Loamy",
+          "Sandy Loam",
+          "Silty Loam"
+        ],
+        "rainfall": [
+          29.04,
+          80.49
+        ],
+        "ph": [
+          5.96,
+          7.59
+        ],
+        "temperature": [
+          9.85,
+          22.45
+        ]
+      },
+      "pigeonpeas": {
+        "states": [
+          "Andhra Pradesh",
+          "Chhattisgarh",
+          "Gujarat",
+          "Jharkhand",
+          "Madhya Pradesh",
+          "Maharashtra",
+          "Odisha",
+          "Rajasthan",
+          "Telangana"
+        ],
+        "seasons": [
+          "Kharif"
+        ],
+        "soil_types": [
+          "Black (Regur)",
+          "Red"
+        ],
+        "soil_textures": [
+          "Clay Loam",
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          123.95,
+          198.43
+        ],
+        "ph": [
+          5.12,
+          6.86
+        ],
+        "temperature": [
+          21.98,
+          31.86
+        ]
+      },
+      "pomegranate": {
+        "states": [
+          "Karnataka",
+          "Maharashtra"
+        ],
+        "seasons": [
+          "Kharif",
+          "Rabi"
+        ],
+        "soil_types": [
+          "Black (Regur)",
+          "Red"
+        ],
+        "soil_textures": [
+          "Clay Loam",
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          83.96,
+          132.44
+        ],
+        "ph": [
+          5.49,
+          6.85
+        ],
+        "temperature": [
+          14.45,
+          25.61
+        ]
+      },
+      "potato": {
+        "states": [
+          "Assam",
+          "Bihar",
+          "Gujarat",
+          "Haryana",
+          "Himachal Pradesh",
+          "Jharkhand",
+          "Karnataka",
+          "Madhya Pradesh",
+          "Maharashtra",
+          "Punjab",
+          "Rajasthan",
+          "Uttar Pradesh",
+          "Uttarakhand",
+          "West Bengal"
+        ],
+        "seasons": [
+          "Rabi"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Loamy",
+          "Mountain",
+          "Red"
+        ],
+        "soil_textures": [
+          "Loamy",
+          "Sandy Loam",
+          "Silty Loam"
+        ],
+        "rainfall": [
+          30.22,
+          80.4
+        ],
+        "ph": [
+          5.44,
+          7.01
+        ],
+        "temperature": [
+          11.91,
+          24.59
+        ]
+      },
+      "radish": {
+        "states": [
+          "Himachal Pradesh",
+          "Odisha",
+          "Punjab",
+          "Rajasthan",
+          "Tamil Nadu",
+          "Uttar Pradesh",
+          "Uttarakhand"
+        ],
+        "seasons": [
+          "Kharif",
+          "Rabi"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Loamy",
+          "Red"
+        ],
+        "soil_textures": [
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          29.02,
+          88.49
+        ],
+        "ph": [
+          6.13,
+          7.44
+        ],
+        "temperature": [
+          9.98,
+          24.56
+        ]
+      },
+      "ragi": {
+        "states": [
+          "Chhattisgarh",
+          "Karnataka",
+          "Maharashtra"
+        ],
+        "seasons": [
+          "Kharif"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Red"
+        ],
+        "soil_textures": [
+          "Clay Loam",
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          38.21,
+          120.96
+        ],
+        "ph": [
+          4.85,
+          7.38
+        ],
+        "temperature": [
+          20.71,
+          32.3
+        ]
+      },
+      "rice": {
+        "states": [
+          "Andhra Pradesh",
+          "Assam",
+          "Bihar",
+          "Chhattisgarh",
+          "Gujarat",
+          "Haryana",
+          "Himachal Pradesh",
+          "Jharkhand",
+          "Karnataka",
+          "Kerala",
+          "Madhya Pradesh",
+          "Maharashtra",
+          "Odisha",
+          "Punjab",
+          "Tamil Nadu",
+          "Telangana",
+          "Uttar Pradesh",
+          "Uttarakhand",
+          "West Bengal"
+        ],
+        "seasons": [
+          "Kharif",
+          "Rabi"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Laterite",
+          "Loamy",
+          "Red"
+        ],
+        "soil_textures": [
+          "Clay Loam",
+          "Clayey",
+          "Loamy",
+          "Silty Loam"
+        ],
+        "rainfall": [
+          152.02,
+          318.54
+        ],
+        "ph": [
+          5.81,
+          7.17
+        ],
+        "temperature": [
+          20.49,
+          29.66
+        ]
+      },
+      "safflower": {
+        "states": [
+          "Maharashtra"
+        ],
+        "seasons": [
+          "Rabi"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Black (Regur)"
+        ],
+        "soil_textures": [
+          "Clay Loam",
+          "Clayey",
+          "Loamy"
+        ],
+        "rainfall": [
+          20.91,
+          71.77
+        ],
+        "ph": [
+          6.03,
+          8.0
+        ],
+        "temperature": [
+          14.82,
+          28.45
+        ]
+      },
+      "sesame": {
+        "states": [
+          "Andhra Pradesh",
+          "Chhattisgarh",
+          "Gujarat",
+          "Karnataka",
+          "Kerala",
+          "Madhya Pradesh",
+          "Maharashtra",
+          "Odisha",
+          "Rajasthan",
+          "Tamil Nadu",
+          "Telangana",
+          "West Bengal"
+        ],
+        "seasons": [
+          "Kharif",
+          "Zaid (Summer)"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Laterite",
+          "Red"
+        ],
+        "soil_textures": [
+          "Loamy",
+          "Sandy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          41.36,
+          99.44
+        ],
+        "ph": [
+          6.08,
+          7.52
+        ],
+        "temperature": [
+          24.83,
+          35.27
+        ]
+      },
+      "sorghum": {
+        "states": [
+          "Andhra Pradesh",
+          "Gujarat",
+          "Haryana",
+          "Karnataka",
+          "Maharashtra",
+          "Rajasthan",
+          "Tamil Nadu",
+          "Telangana"
+        ],
+        "seasons": [
+          "Kharif",
+          "Rabi"
+        ],
+        "soil_types": [
+          "Arid/Desert",
+          "Black (Regur)",
+          "Loamy",
+          "Red"
+        ],
+        "soil_textures": [
+          "Clay Loam",
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          35.2,
+          88.82
+        ],
+        "ph": [
+          5.94,
+          7.44
+        ],
+        "temperature": [
+          24.3,
+          33.9
+        ]
+      },
+      "soybean": {
+        "states": [
+          "Chhattisgarh",
+          "Madhya Pradesh",
+          "Maharashtra",
+          "Rajasthan",
+          "Telangana"
+        ],
+        "seasons": [
+          "Kharif"
+        ],
+        "soil_types": [
+          "Black (Regur)",
+          "Loamy",
+          "Red"
+        ],
+        "soil_textures": [
+          "Clay Loam",
+          "Loamy"
+        ],
+        "rainfall": [
+          77.37,
+          149.72
+        ],
+        "ph": [
+          5.6,
+          7.14
+        ],
+        "temperature": [
+          22.05,
+          31.04
+        ]
+      },
+      "spinach": {
+        "states": [
+          "Himachal Pradesh",
+          "Kerala",
+          "Madhya Pradesh",
+          "Odisha",
+          "Punjab",
+          "Rajasthan",
+          "Uttar Pradesh",
+          "Uttarakhand"
+        ],
+        "seasons": [
+          "Kharif",
+          "Rabi"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Loamy",
+          "Red"
+        ],
+        "soil_textures": [
+          "Loamy",
+          "Sandy Loam",
+          "Silty Loam"
+        ],
+        "rainfall": [
+          30.21,
+          88.26
+        ],
+        "ph": [
+          5.94,
+          7.44
+        ],
+        "temperature": [
+          9.32,
+          24.79
+        ]
+      },
+      "sugarcane": {
+        "states": [
+          "Andhra Pradesh",
+          "Assam",
+          "Bihar",
+          "Chhattisgarh",
+          "Gujarat",
+          "Haryana",
+          "Jharkhand",
+          "Karnataka",
+          "Madhya Pradesh",
+          "Maharashtra",
+          "Odisha",
+          "Punjab",
+          "Tamil Nadu",
+          "Uttar Pradesh",
+          "West Bengal"
+        ],
+        "seasons": [
+          "Kharif",
+          "Rabi"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Black (Regur)",
+          "Loamy"
+        ],
+        "soil_textures": [
+          "Clay Loam",
+          "Loamy",
+          "Silty Loam"
+        ],
+        "rainfall": [
+          136.42,
+          229.26
+        ],
+        "ph": [
+          5.68,
+          7.26
+        ],
+        "temperature": [
+          23.0,
+          33.04
+        ]
+      },
+      "sunflower": {
+        "states": [
+          "Andhra Pradesh",
+          "Gujarat",
+          "Haryana",
+          "Karnataka",
+          "Maharashtra",
+          "Punjab",
+          "Uttar Pradesh"
+        ],
+        "seasons": [
+          "Kharif",
+          "Rabi",
+          "Zaid (Summer)"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Black (Regur)",
+          "Red"
+        ],
+        "soil_textures": [
+          "Clay Loam",
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          41.39,
+          112.76
+        ],
+        "ph": [
+          6.05,
+          8.08
+        ],
+        "temperature": [
+          19.73,
+          32.57
+        ]
+      },
+      "sweetpotato": {
+        "states": [
+          "Andhra Pradesh",
+          "Kerala",
+          "Odisha",
+          "Tamil Nadu",
+          "Telangana"
+        ],
+        "seasons": [
+          "Kharif"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Laterite",
+          "Red"
+        ],
+        "soil_textures": [
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          55.85,
+          153.21
+        ],
+        "ph": [
+          5.44,
+          7.1
+        ],
+        "temperature": [
+          19.85,
+          32.48
+        ]
+      },
+      "tapioca": {
+        "states": [
+          "Kerala",
+          "Tamil Nadu"
+        ],
+        "seasons": [
+          "Kharif"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Laterite",
+          "Red"
+        ],
+        "soil_textures": [
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          90.97,
+          215.86
+        ],
+        "ph": [
+          4.96,
+          6.93
+        ],
+        "temperature": [
+          21.23,
+          35.05
+        ]
+      },
+      "tomato": {
+        "states": [
+          "Andhra Pradesh",
+          "Assam",
+          "Bihar",
+          "Chhattisgarh",
+          "Gujarat",
+          "Haryana",
+          "Himachal Pradesh",
+          "Jharkhand",
+          "Karnataka",
+          "Kerala",
+          "Madhya Pradesh",
+          "Maharashtra",
+          "Odisha",
+          "Punjab",
+          "Rajasthan",
+          "Tamil Nadu",
+          "Telangana",
+          "Uttar Pradesh",
+          "Uttarakhand",
+          "West Bengal"
+        ],
+        "seasons": [
+          "Kharif",
+          "Rabi",
+          "Zaid (Summer)"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Laterite",
+          "Loamy",
+          "Red"
+        ],
+        "soil_textures": [
+          "Clay Loam",
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          34.88,
+          123.92
+        ],
+        "ph": [
+          6.18,
+          7.6
+        ],
+        "temperature": [
+          17.65,
+          31.01
+        ]
+      },
+      "tur": {
+        "states": [
+          "Andhra Pradesh",
+          "Chhattisgarh",
+          "Gujarat",
+          "Jharkhand",
+          "Madhya Pradesh",
+          "Maharashtra",
+          "Odisha",
+          "Rajasthan",
+          "Telangana"
+        ],
+        "seasons": [
+          "Kharif"
+        ],
+        "soil_types": [
+          "Black (Regur)",
+          "Loamy",
+          "Red"
+        ],
+        "soil_textures": [
+          "Clay Loam",
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          93.68,
+          199.03
+        ],
+        "ph": [
+          5.35,
+          6.54
+        ],
+        "temperature": [
+          23.84,
+          33.07
+        ]
+      },
+      "turmeric": {
+        "states": [
+          "Andhra Pradesh",
+          "Assam",
+          "Karnataka",
+          "Kerala",
+          "Maharashtra",
+          "Odisha",
+          "Tamil Nadu",
+          "Telangana"
+        ],
+        "seasons": [
+          "Kharif"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Laterite",
+          "Red"
+        ],
+        "soil_textures": [
+          "Clay Loam",
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          108.29,
+          195.79
+        ],
+        "ph": [
+          5.44,
+          7.49
+        ],
+        "temperature": [
+          19.74,
+          32.46
+        ]
+      },
+      "watermelon": {
+        "states": [
+          "Rajasthan"
+        ],
+        "seasons": [
+          "Zaid (Summer)"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Arid/Desert",
+          "Red"
+        ],
+        "soil_textures": [
+          "Loamy",
+          "Sandy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          34.35,
+          74.44
+        ],
+        "ph": [
+          5.95,
+          7.58
+        ],
+        "temperature": [
+          22.1,
+          31.73
+        ]
+      },
+      "wheat": {
+        "states": [
+          "Bihar",
+          "Chhattisgarh",
+          "Gujarat",
+          "Haryana",
+          "Himachal Pradesh",
+          "Jharkhand",
+          "Madhya Pradesh",
+          "Maharashtra",
+          "Punjab",
+          "Rajasthan",
+          "Uttar Pradesh",
+          "Uttarakhand",
+          "West Bengal"
+        ],
+        "seasons": [
+          "Rabi"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Black (Regur)",
+          "Loamy"
+        ],
+        "soil_textures": [
+          "Clay Loam",
+          "Loamy",
+          "Sandy Loam"
+        ],
+        "rainfall": [
+          42.13,
+          101.81
+        ],
+        "ph": [
+          5.99,
+          7.55
+        ],
+        "temperature": [
+          12.36,
+          24.84
+        ]
+      }
+    },
+    "penalties": {
+      "state": 0.45,
+      "season": 0.35,
+      "soil_type": 0.2,
+      "rainfall": 0.2,
+      "ph": 0.2,
+      "temperature": 0.15,
+      "soil_texture": 0.1
+    },
+    "good_fit": 0.75,
+    "fair_fit": 0.45,
+    "fit_weight": {
+      "good": 1.0,
+      "fair": 0.65,
+      "poor": 0.3,
+      "unknown": 1.0
+    }
+  }
+}

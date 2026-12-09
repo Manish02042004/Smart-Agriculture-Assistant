@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% block title %}Offline Information - Smart Agriculture Assistant{% endblock %}
+
+{% block content %}
+<div class="page-head">
+  <h1>Using this site without internet</h1>
+  <p>
+    This is a normal website that has been set up so that pages you have already
+    visited still open when the connection drops. It is honest about what that
+    does and does not cover.
+  </p>
+</div>
+
+<section class="section">
+  <h2>What works offline</h2>
+  <ul>
+    <li>Opening pages you have already visited in this browser.</li>
+    <li><strong>Crop Recommendation</strong>, using a bundled copy of the model
+        that runs in the browser.</li>
+    <li><strong>Disease Detection</strong>, using a bundled copy of the model
+        that runs in the browser.</li>
+    <li><strong>Crop Profitability</strong>, because the arithmetic happens in
+        the page itself.</li>
+    <li><strong>Weather</strong>, showing the last reading this app saved for
+        the place you ask about, clearly labelled as saved.</li>
+    <li><strong>Market Prices</strong>, searched out of the recorded daily
+        arrivals bundled with the app.</li>
+    <li><strong>Sign up and log in</strong> with an account kept in this
+        browser. These offline accounts live on this device only.</li>
+  </ul>
+</section>
+
+<section class="section">
+  <h2>What needs internet</h2>
+  <ul>
+    <li><strong>Current weather.</strong> A fresh reading comes from the
+        OpenWeatherMap API. Offline the app shows an older saved reading with
+        its original time instead of pretending it is current.</li>
+    <li><strong>Fresh market prices.</strong> A price is only as new as the last
+        time the data file was updated, so it is never presented as "live" when
+        it is not.</li>
+    <li><strong>Your normal (Firebase) account.</strong> Cloud sign-in is
+        checked by Google, so offline you log in with a device-local account
+        instead.</li>
+  </ul>
+</section>
+
+<section class="section">
+  <h2>How the offline caching works</h2>
+  <div class="card card-soft">
+    <p style="margin-bottom:0">
+      A small <em>service worker</em> (<code>static/service-worker.js</code>) keeps
+      a copy of the pages and the stylesheet in your browser's cache. When you are
+      offline your browser serves that copy. When you are back online it fetches
+      fresh pages again. Nothing private is put into the cache.
+    </p>
+  </div>
+</section>
+
+<div class="btn-row">
+  <a class="btn btn-outline" href="{{ url_for('home') }}">Back to Home</a>
+</div>
+
+{% endblock %}

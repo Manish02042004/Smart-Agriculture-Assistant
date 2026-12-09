@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{% block title %}Smart Agriculture Assistant{% endblock %}</title>
+
+
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+  <link rel="icon" href="{{ url_for('static', filename='img/favicon.svg') }}" type="image/svg+xml" />
+
+
+  <link rel="manifest" href="{{ url_for('static', filename='manifest.webmanifest') }}" />
+  <meta name="theme-color" content="#2e7d32" />
+</head>
+<body>
+
+
+<header class="navbar">
+  <div class="nav-inner">
+
+    <a class="brand" href="{{ url_for('home') }}">
+      <svg class="brand-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 2C7 6 5 9 5 13a7 7 0 0 0 14 0c0-4-2-7-7-11Z"/>
+        <path d="M12 22V11" stroke="#ffffff" stroke-width="1.6" fill="none"/>
+      </svg>
+      <span>Smart Agriculture Assistant</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">
+      Menu
+    </button>
+
+    <nav class="nav-links" id="navLinks">
+      {% if user %}
+        <a href="{{ url_for('dashboard') }}" class="{{ 'active' if request.endpoint in ['dashboard', 'history'] }}">Dashboard</a>
+        <a href="{{ url_for('logout') }}" id="logoutLink" class="nav-logout">Log out</a>
+      {% else %}
+        <a href="{{ url_for('login') }}" class="{{ 'active' if request.endpoint in ['login', 'demo_login'] }}">Login</a>
+        <a href="{{ url_for('signup') }}" class="{{ 'active' if request.endpoint in ['signup', 'demo_signup'] }}">Sign Up</a>
+      {% endif %}
+
+      <a href="{{ url_for('home') }}" class="{{ 'active' if request.endpoint == 'home' }}">Home</a>
+      <a href="{{ url_for('crop_recommendation_page') }}" class="{{ 'active' if request.endpoint == 'crop_recommendation_page' }}">Crop Recommendation</a>
+      <a href="{{ url_for('disease_detection_page') }}" class="{{ 'active' if request.endpoint == 'disease_detection_page' }}">Disease Detection</a>
+      <a href="{{ url_for('weather_page') }}" class="{{ 'active' if request.endpoint == 'weather_page' }}">Weather</a>
+      <a href="{{ url_for('market_prices_page') }}" class="{{ 'active' if request.endpoint == 'market_prices_page' }}">Market Prices</a>
+      <a href="{{ url_for('profitability_page') }}" class="{{ 'active' if request.endpoint == 'profitability_page' }}">Profitability</a>
+    </nav>
+
+  </div>
+</header>
+
+
+<main class="container">
+
+  {% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+      <div class="flash-area">
+        {% for category, message in messages %}
+          <div class="flash flash-{{ category }}">{{ message }}</div>
+        {% endfor %}
+      </div>
+    {% endif %}
+  {% endwith %}
+
+  {% block content %}{% endblock %}
+</main>
+
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+
+{% if config_status.firebase_web %}
+
+  <script>
+    window.FIREBASE_CONFIG = {{ firebase_config | tojson }};
+  </script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="{{ url_for('static', filename='js/firebase-client.js') }}"></script>
+{% endif %}
+
+{% block scripts %}{% endblock %}
+</body>
+</html>

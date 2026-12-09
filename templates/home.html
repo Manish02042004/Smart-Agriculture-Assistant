@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+{% block title %}Home - Smart Agriculture Assistant{% endblock %}
+
+{% block content %}
+
+
+<section class="hero">
+  <div>
+    <h1>Smart Agriculture Assistant</h1>
+    <p>
+      A simple web tool that helps Indian farmers decide what to grow, check
+      what is wrong with a crop leaf, see the local weather, compare mandi
+      prices and estimate the profit of a crop before sowing it.
+    </p>
+
+    <div class="hero-buttons">
+      <a class="btn" href="{{ url_for('crop_recommendation_page') }}">Recommend a crop</a>
+      <a class="btn btn-outline" href="{{ url_for('disease_detection_page') }}">Check a leaf photo</a>
+    </div>
+  </div>
+
+  <div>
+    <img
+      src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=simple%20flat%20vector%20illustration%20of%20an%20Indian%20farmer%20standing%20in%20a%20green%20paddy%20field%20with%20a%20small%20farmhouse%20and%20sun%2C%20clean%20minimal%20style%2C%20green%20and%20white%20colour%20palette&image_size=landscape_4_3"
+      alt="Illustration of a farmer in a green field"
+      width="640" height="480" />
+  </div>
+</section>
+
+
+<section class="section">
+  <h2>What you can do here</h2>
+  <p class="muted">Open any card to jump straight to that tool.</p>
+
+  <div class="feature-grid">
+
+    <a class="feature feature-link" href="{{ url_for('crop_recommendation_page') }}">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C7 6 5 9 5 13a7 7 0 0 0 14 0c0-4-2-7-7-11Z"/></svg>
+      <h3>Crop Recommendation</h3>
+    </a>
+
+    <a class="feature feature-link" href="{{ url_for('disease_detection_page') }}">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20c2-6 6-9 12-10-1 6-4 9-9 10H4Zm12-10 4-6-6 2"/></svg>
+      <h3>Plant Disease Detection</h3>
+    </a>
+
+    <a class="feature feature-link" href="{{ url_for('weather_page') }}">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18a4 4 0 0 1 0-8 5.5 5.5 0 0 1 10.5-1.5A3.5 3.5 0 0 1 18 18H6Zm8-9v2h3l-4 6v-3H10l4-5Z"/></svg>
+      <h3>Weather</h3>
+    </a>
+
+    <a class="feature feature-link" href="{{ url_for('market_prices_page') }}">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10h4v10H4Zm6 0V4h4v16h-4Zm6 0v-7h4v7h-4Z"/></svg>
+      <h3>Market Prices</h3>
+    </a>
+
+    <a class="feature feature-link" href="{{ url_for('profitability_page') }}">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M8 7h6a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h6"/></svg>
+      <h3>Crop Profitability</h3>
+    </a>
+
+    <a class="feature feature-link" href="{{ url_for('dashboard') }}">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9h-9V3Z"/><path d="M14 3v5h5"/></svg>
+      <h3>Accounts &amp; History</h3>
+    </a>
+
+  </div>
+</section>
+
+{% endblock %}

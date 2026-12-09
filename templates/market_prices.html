@@ -1,0 +1,188 @@
+{% extends "base.html" %}
+{% block title %}Market Prices - Smart Agriculture Assistant{% endblock %}
+
+{% block content %}
+
+{% macro recorded_table(rows) %}
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Arrival date</th>
+          <th>Commodity</th>
+          <th>Variety</th>
+          <th>Market</th>
+          <th>District</th>
+          <th>State</th>
+          <th>Min</th>
+          <th>Max</th>
+          <th>Modal</th>
+          <th>Unit</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for row in rows %}
+          <tr>
+            <td class="nowrap">{{ row.arrival_date }}</td>
+            <td>{{ row.commodity }}</td>
+            <td>{{ row.variety }}</td>
+            <td>{{ row.market }}</td>
+            <td>{{ row.district }}</td>
+            <td>{{ row.state }}</td>
+            <td>{{ "%.2f"|format(row.min_price) }}</td>
+            <td>{{ "%.2f"|format(row.max_price) }}</td>
+            <td><strong>{{ "%.2f"|format(row.modal_price) }}</strong></td>
+            <td class="nowrap">{{ row.unit }}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+{% endmacro %}
+
+<div class="page-head">
+  <h1>Market Prices</h1>
+</div>
+
+
+<div id="marketStatus" class="notice" hidden></div>
+
+
+<section class="section" id="liveCropsSection">
+  <h2>Live prices for your crops</h2>
+  <p class="muted small">Wholesale mandi (APMC) prices, in ₹ per quintal.</p>
+
+  {% if not live_groups %}
+    <div class="notice notice-info">
+      You are not following any crops yet. Open your
+      <a href="{{ url_for('dashboard') }}">dashboard</a>, add a few names in
+      "Crops to follow on Market Prices", and save. They will appear here with
+      their live prices.
+    </div>
+  {% else %}
+    {% if farm_state %}
+      <p class="muted small">
+        Filtered to your saved state: <strong>{{ farm_state }}</strong>.
+      </p>
+    {% endif %}
+
+    {% for group in live_groups %}
+      <div class="card">
+        <h3>{{ group.crop }}</h3>
+
+        {% if group.result.ok and group.result.rows %}
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Market</th>
+                  <th>District</th>
+                  <th>State</th>
+                  <th>Variety</th>
+                  <th>Arrival date</th>
+                  <th>Min</th>
+                  <th>Max</th>
+                  <th>Modal</th>
+                  <th>Unit</th>
+                </tr>
+              </thead>
+              <tbody>
+                {% for row in group.result.rows %}
+                  <tr>
+                    <td>{{ row.market }}</td>
+                    <td>{{ row.district }}</td>
+                    <td>{{ row.state }}</td>
+                    <td>{{ row.variety }}</td>
+                    <td class="nowrap">{{ row.arrival_date }}</td>
+                    <td>{{ "%.2f"|format(row.min_price) }}</td>
+                    <td>{{ "%.2f"|format(row.max_price) }}</td>
+                    <td><strong>{{ "%.2f"|format(row.modal_price) }}</strong></td>
+                    <td class="nowrap">{{ row.unit }}</td>
+                  </tr>
+                {% endfor %}
+              </tbody>
+            </table>
+          </div>
+          <p class="muted small">
+            Live from {{ group.result.rows[0].source }}, fetched
+            {{ group.result.fetched_at_utc }}.
+          </p>
+        {% else %}
+          {% if group.result.note %}
+            <div class="notice notice-info">{{ group.result.note }}</div>
+          {% elif group.result.ok %}
+            <div class="notice notice-info">
+              The live source has no {{ group.crop }} records right now{% if farm_state %}
+              for {{ farm_state }}{% endif %}. This is normal when the crop is out
+              of season or not traded today.
+            </div>
+          {% else %}
+            <div class="notice notice-warn">
+              Could not load live prices for {{ group.crop }}: {{ group.result.error }}
+            </div>
+          {% endif %}
+        {% endif %}
+      </div>
+    {% endfor %}
+  {% endif %}
+</section>
+
+
+
+<div class="card" id="marketSearchCard" hidden>
+  <form method="get" action="{{ url_for('market_prices_page') }}" id="marketForm">
+    <div class="grid">
+      <div class="field">
+        <label for="commodity">Commodity <span class="hint">(optional, partial names work)</span></label>
+        <input type="text" id="commodity" name="commodity" list="commodityList"
+               value="{{ commodity }}" placeholder="e.g. Rice, Paddy, Wheat" />
+        <datalist id="commodityList">
+          {% for name in commodities[:200] %}
+            <option value="{{ name }}"></option>
+          {% endfor %}
+        </datalist>
+      </div>
+
+      <div class="field">
+        <label for="state">State <span class="hint">(optional)</span></label>
+        <select id="state" name="state">
+          <option value="">All states</option>
+          {% for name in states %}
+            <option value="{{ name }}" {{ 'selected' if state == name }}>{{ name }}</option>
+          {% endfor %}
+        </select>
+      </div>
+    </div>
+    <div class="form-actions">
+      <button type="submit" class="btn">Search prices</button>
+      <a class="btn btn-outline" href="{{ url_for('market_prices_page') }}">Clear</a>
+    </div>
+  </form>
+</div>
+
+
+
+<section class="section" id="recordedSection" hidden>
+  <h2>Recorded prices</h2>
+
+  <div id="offlineMarketResult">
+    {% if rows %}
+      {{ recorded_table(rows) }}
+    {% else %}
+      <div class="notice notice-info">
+        No rows matched. Try a shorter commodity name such as "Rice" or "Paddy",
+        or clear the state filter.
+      </div>
+    {% endif %}
+  </div>
+</section>
+
+<div class="btn-row">
+  <a class="btn btn-outline" href="{{ url_for('profitability_page') }}">Use a price in the profit calculator</a>
+</div>
+
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/offline-market.js') }}"></script>
+{% endblock %}

@@ -1,0 +1,124 @@
+{% extends "base.html" %}
+{% block title %}Plant Disease Detection - Smart Agriculture Assistant{% endblock %}
+
+{% block content %}
+<div class="page-head">
+  <h1>Plant Disease Detection</h1>
+</div>
+
+{% if not model_ready %}
+  <div class="notice notice-error">
+    <strong>The disease model is not available yet.</strong>
+    Train it with <code>python training/train_disease_model.py</code> and restart
+    the app. That script writes <code>models/disease_mobilenetv2.pt</code> and
+    <code>models/disease_labels.json</code>.
+  </div>
+{% endif %}
+
+
+<div class="card">
+  <form method="post" id="diseaseForm" action="{{ url_for('disease_detection_page') }}" enctype="multipart/form-data">
+    <div class="field">
+      <label for="leaf_image">Leaf photo <span class="hint">(JPG or PNG, up to 5 MB)</span></label>
+      <input type="file" id="leaf_image" name="leaf_image" accept="image/*" capture="environment" required />
+    </div>
+    <p class="muted small">
+      On a phone the same button can open the camera. Take the photo from about
+      20-30 cm away, in good light, with only one leaf in the frame.
+    </p>
+    <div class="form-actions">
+      <button type="submit" class="btn" {{ 'disabled' if not model_ready }}>Check this leaf</button>
+    </div>
+  </form>
+</div>
+
+
+<div id="offlineDiseaseResult"></div>
+
+
+{% if result %}
+
+  {% if result.image_url %}
+    <section class="section">
+      <h2>Your photo</h2>
+      <img class="leaf-photo" src="{{ result.image_url }}" alt="The leaf photo you uploaded" />
+    </section>
+  {% endif %}
+
+  {% if not result.ok %}
+    <div class="notice notice-error">
+      <strong>No result.</strong> {{ result.error }}
+    </div>
+  {% else %}
+
+    {% if result.warning %}
+      <div class="notice notice-warn">{{ result.warning }}</div>
+    {% endif %}
+
+    <div class="card {{ 'card-highlight' if not result.uncertain else '' }}">
+      <h2 style="margin-bottom:0.3rem">
+        {{ result.crop }} &mdash;
+        {% if result.is_healthy %}healthy leaf{% else %}{{ result.disease }}{% endif %}
+      </h2>
+      <p style="margin-bottom:0.3rem">
+        Confidence: <strong>{{ "%.1f"|format(result.confidence * 100) }}%</strong>
+        {% if result.uncertain %}<span class="negative">(too low to rely on)</span>{% endif %}
+      </p>
+    </div>
+
+    {% if not result.uncertain %}
+      <section class="section">
+        <h2>What you may see on the plant (symptoms)</h2>
+        <p>{{ result.symptoms }}</p>
+      </section>
+
+      <section class="section">
+        <h2>Prevention</h2>
+        <p>{{ result.prevention }}</p>
+      </section>
+
+      <section class="section">
+        <h2>General management</h2>
+        <p>{{ result.management }}</p>
+        <div class="notice notice-warn" style="margin-top:0.6rem">
+          This is general crop-management advice only. It does not name any
+          pesticide or dose. For a chemical treatment, ask your local
+          agriculture officer or KVK, because the right product and dose depend
+          on your crop stage, the local rules and the exact disease strain.
+        </div>
+      </section>
+    {% endif %}
+
+    <section class="section">
+      <h2>Next best guesses</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Crop</th><th>Disease</th><th>Confidence</th></tr></thead>
+          <tbody>
+            {% for item in result.top_k %}
+              <tr>
+                <td>{{ item.crop }}</td>
+                <td>{{ item.disease }}</td>
+                <td>{{ "%.1f"|format(item.confidence * 100) }}%</td>
+              </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+      <p class="muted small">
+        If the top three are close together, the model is struggling to tell them
+        apart and you should treat all of them as possibilities.
+      </p>
+    </section>
+
+  {% endif %}
+{% endif %}
+
+{% endblock %}
+
+{% block scripts %}
+{% if model_ready %}
+
+<script src="{{ url_for('static', filename='js/offline-disease.js') }}"></script>
+{% endif %}
+{% endblock %}

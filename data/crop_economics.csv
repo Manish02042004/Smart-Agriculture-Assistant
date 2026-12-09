@@ -1,0 +1,321 @@
+crop,crop_year,section,sl_no,item,sub_item,state,value
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),I-1.1,Cost of Cultivation (Rs./Hectare),A1,Gujarat,38193.48
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),I-1.1,Cost of Cultivation (Rs./Hectare),A1,Haryana,20444.55
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),I-1.1,Cost of Cultivation (Rs./Hectare),A1,Maharastra,43208.82
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),I-1.1,Cost of Cultivation (Rs./Hectare),A1,Rajasthan,16344.7
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),I-1.1,Cost of Cultivation (Rs./Hectare),A1,Uttar Pradesh,19399.08
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),1.2,Cost of Cultivation (Rs./Hectare),A2,Gujarat,38193.48
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),1.2,Cost of Cultivation (Rs./Hectare),A2,Haryana,20605.2
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),1.2,Cost of Cultivation (Rs./Hectare),A2,Maharastra,43208.82
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),1.2,Cost of Cultivation (Rs./Hectare),A2,Rajasthan,16395.81
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),1.2,Cost of Cultivation (Rs./Hectare),A2,Uttar Pradesh,20955.95
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),1.3,Cost of Cultivation (Rs./Hectare),A2+FL,Gujarat,51787.22
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),1.3,Cost of Cultivation (Rs./Hectare),A2+FL,Haryana,31122.75
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),1.3,Cost of Cultivation (Rs./Hectare),A2+FL,Maharastra,59326.39
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),1.3,Cost of Cultivation (Rs./Hectare),A2+FL,Rajasthan,32063.26
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),1.3,Cost of Cultivation (Rs./Hectare),A2+FL,Uttar Pradesh,30920.41
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),1.4,Cost of Cultivation (Rs./Hectare),B1,Gujarat,41040.29
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),1.4,Cost of Cultivation (Rs./Hectare),B1,Haryana,22720.66
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),1.4,Cost of Cultivation (Rs./Hectare),B1,Maharastra,46813.77
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),1.4,Cost of Cultivation (Rs./Hectare),B1,Rajasthan,18565.72
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),1.4,Cost of Cultivation (Rs./Hectare),B1,Uttar Pradesh,20835.06
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),1.5,Cost of Cultivation (Rs./Hectare),B2,Gujarat,54702.77
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),1.5,Cost of Cultivation (Rs./Hectare),B2,Haryana,33033.29
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),1.5,Cost of Cultivation (Rs./Hectare),B2,Maharastra,56808.87
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),1.5,Cost of Cultivation (Rs./Hectare),B2,Rajasthan,23876.6
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),1.5,Cost of Cultivation (Rs./Hectare),B2,Uttar Pradesh,33721.91
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),1.6,Cost of Cultivation (Rs./Hectare),C1,Gujarat,54634.03
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),1.6,Cost of Cultivation (Rs./Hectare),C1,Haryana,33238.21
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),1.6,Cost of Cultivation (Rs./Hectare),C1,Maharastra,62931.35
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),1.6,Cost of Cultivation (Rs./Hectare),C1,Rajasthan,34233.16
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),1.6,Cost of Cultivation (Rs./Hectare),C1,Uttar Pradesh,30799.52
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),1.7,Cost of Cultivation (Rs./Hectare),C2,Gujarat,68296.5
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),1.7,Cost of Cultivation (Rs./Hectare),C2,Haryana,43550.82
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),1.7,Cost of Cultivation (Rs./Hectare),C2,Maharastra,72926.49
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),1.7,Cost of Cultivation (Rs./Hectare),C2,Rajasthan,39544.05
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),1.7,Cost of Cultivation (Rs./Hectare),C2,Uttar Pradesh,43686.38
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),1.8,Cost of Cultivation (Rs./Hectare),C2 Revised,Gujarat,68435.71
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),1.8,Cost of Cultivation (Rs./Hectare),C2 Revised,Haryana,43783.05
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),1.8,Cost of Cultivation (Rs./Hectare),C2 Revised,Maharastra,72926.49
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),1.8,Cost of Cultivation (Rs./Hectare),C2 Revised,Rajasthan,41334.23
+BAJRA,2021-22,Cost of Cultivation (Rs./Hectare),1.8,Cost of Cultivation (Rs./Hectare),C2 Revised,Uttar Pradesh,43686.38
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.1,Cost of Production (Rs./Qtl),A1,Gujarat,977.8
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.1,Cost of Production (Rs./Qtl),A1,Haryana,1239.71
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.1,Cost of Production (Rs./Qtl),A1,Maharastra,1456.02
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.1,Cost of Production (Rs./Qtl),A1,Rajasthan,847.27
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.1,Cost of Production (Rs./Qtl),A1,Uttar Pradesh,785.34
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.2,Cost of Production (Rs./Qtl),A2,Gujarat,977.8
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.2,Cost of Production (Rs./Qtl),A2,Haryana,1246.25
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.2,Cost of Production (Rs./Qtl),A2,Maharastra,1456.02
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.2,Cost of Production (Rs./Qtl),A2,Rajasthan,849.27
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.2,Cost of Production (Rs./Qtl),A2,Uttar Pradesh,859.92
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.3,Cost of Production (Rs./Qtl),A2+FL,Gujarat,1305.32
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.3,Cost of Production (Rs./Qtl),A2+FL,Haryana,1904.08
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.3,Cost of Production (Rs./Qtl),A2+FL,Maharastra,1985.09
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.3,Cost of Production (Rs./Qtl),A2+FL,Rajasthan,1626.53
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.3,Cost of Production (Rs./Qtl),A2+FL,Uttar Pradesh,1262.93
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.4,Cost of Production (Rs./Qtl),B1,Gujarat,1049.7
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.4,Cost of Production (Rs./Qtl),B1,Haryana,1377.82
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.4,Cost of Production (Rs./Qtl),B1,Maharastra,1577.29
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.4,Cost of Production (Rs./Qtl),B1,Rajasthan,952.52
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.4,Cost of Production (Rs./Qtl),B1,Uttar Pradesh,842.08
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.5,Cost of Production (Rs./Qtl),B2,Gujarat,1390.54
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.5,Cost of Production (Rs./Qtl),B2,Haryana,2005.01
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.5,Cost of Production (Rs./Qtl),B2,Maharastra,1912.75
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.5,Cost of Production (Rs./Qtl),B2,Rajasthan,1208.36
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.5,Cost of Production (Rs./Qtl),B2,Uttar Pradesh,1360.74
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.6,Cost of Production (Rs./Qtl),C1,Gujarat,1379.84
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.6,Cost of Production (Rs./Qtl),C1,Haryana,2026.76
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.6,Cost of Production (Rs./Qtl),C1,Maharastra,2115.55
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.6,Cost of Production (Rs./Qtl),C1,Rajasthan,1732.18
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.6,Cost of Production (Rs./Qtl),C1,Uttar Pradesh,1259.63
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.7,Cost of Production (Rs./Qtl),C2,Gujarat,1720.67
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.7,Cost of Production (Rs./Qtl),C2,Haryana,2653.95
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.7,Cost of Production (Rs./Qtl),C2,Maharastra,2450.99
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.7,Cost of Production (Rs./Qtl),C2,Rajasthan,1988.02
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.7,Cost of Production (Rs./Qtl),C2,Uttar Pradesh,1778.28
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.8,Cost of Production (Rs./Qtl),C2 Revised,Gujarat,1724.32
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.8,Cost of Production (Rs./Qtl),C2 Revised,Haryana,2667.43
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.8,Cost of Production (Rs./Qtl),C2 Revised,Maharastra,2450.99
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.8,Cost of Production (Rs./Qtl),C2 Revised,Rajasthan,2078.49
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.8,Cost of Production (Rs./Qtl),C2 Revised,Uttar Pradesh,1778.28
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.9,Cost of Production (Rs./Qtl),C3,Gujarat,1896.75
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.9,Cost of Production (Rs./Qtl),C3,Haryana,2934.18
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.9,Cost of Production (Rs./Qtl),C3,Maharastra,2696.09
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.9,Cost of Production (Rs./Qtl),C3,Rajasthan,2286.34
+BAJRA,2021-22,Cost of Production (Rs./Qtl),2.9,Cost of Production (Rs./Qtl),C3,Uttar Pradesh,1956.11
+BAJRA,2021-22,Value of Main Product (Rs./Hectare),3,Value of Main Product (Rs./Hectare),,Gujarat,57561.76
+BAJRA,2021-22,Value of Main Product (Rs./Hectare),3,Value of Main Product (Rs./Hectare),,Haryana,35007.03
+BAJRA,2021-22,Value of Main Product (Rs./Hectare),3,Value of Main Product (Rs./Hectare),,Maharastra,52842.41
+BAJRA,2021-22,Value of Main Product (Rs./Hectare),3,Value of Main Product (Rs./Hectare),,Rajasthan,17551.98
+BAJRA,2021-22,Value of Main Product (Rs./Hectare),3,Value of Main Product (Rs./Hectare),,Uttar Pradesh,30863.52
+BAJRA,2021-22,Value of By- Product (Rs./Hectare),4,Value of By- Product (Rs./Hectare),,Gujarat,24786.46
+BAJRA,2021-22,Value of By- Product (Rs./Hectare),4,Value of By- Product (Rs./Hectare),,Haryana,4905.48
+BAJRA,2021-22,Value of By- Product (Rs./Hectare),4,Value of By- Product (Rs./Hectare),,Maharastra,7116.22
+BAJRA,2021-22,Value of By- Product (Rs./Hectare),4,Value of By- Product (Rs./Hectare),,Rajasthan,14300.52
+BAJRA,2021-22,Value of By- Product (Rs./Hectare),4,Value of By- Product (Rs./Hectare),,Uttar Pradesh,9091.94
+BAJRA,2021-22,Seed (Kg.),5.1,Seed (Kg.),,Gujarat,6.77
+BAJRA,2021-22,Seed (Kg.),5.1,Seed (Kg.),,Haryana,4.38
+BAJRA,2021-22,Seed (Kg.),5.1,Seed (Kg.),,Maharastra,4.09
+BAJRA,2021-22,Seed (Kg.),5.1,Seed (Kg.),,Rajasthan,5.34
+BAJRA,2021-22,Seed (Kg.),5.1,Seed (Kg.),,Uttar Pradesh,4.95
+BAJRA,2021-22,Fertilizer (Kg. Nutrients),5.2,Fertilizer (Kg. Nutrients),,Gujarat,155.35
+BAJRA,2021-22,Fertilizer (Kg. Nutrients),5.2,Fertilizer (Kg. Nutrients),,Haryana,96.0
+BAJRA,2021-22,Fertilizer (Kg. Nutrients),5.2,Fertilizer (Kg. Nutrients),,Maharastra,133.64
+BAJRA,2021-22,Fertilizer (Kg. Nutrients),5.2,Fertilizer (Kg. Nutrients),,Rajasthan,30.88
+BAJRA,2021-22,Fertilizer (Kg. Nutrients),5.2,Fertilizer (Kg. Nutrients),,Uttar Pradesh,59.3
+BAJRA,2021-22,Manure (Qtl.),5.3,Manure (Qtl.),,Gujarat,5.62
+BAJRA,2021-22,Manure (Qtl.),5.3,Manure (Qtl.),,Haryana,0.0
+BAJRA,2021-22,Manure (Qtl.),5.3,Manure (Qtl.),,Maharastra,0.89
+BAJRA,2021-22,Manure (Qtl.),5.3,Manure (Qtl.),,Rajasthan,4.16
+BAJRA,2021-22,Manure (Qtl.),5.3,Manure (Qtl.),,Uttar Pradesh,0.0
+BAJRA,2021-22,Human Labour* (Man Hrs.),5.4,Human Labour* (Man Hrs.),,Gujarat,668.53
+BAJRA,2021-22,Human Labour* (Man Hrs.),5.4,Human Labour* (Man Hrs.),,Haryana,247.22
+BAJRA,2021-22,Human Labour* (Man Hrs.),5.4,Human Labour* (Man Hrs.),,Maharastra,670.63
+BAJRA,2021-22,Human Labour* (Man Hrs.),5.4,Human Labour* (Man Hrs.),,Rajasthan,345.19
+BAJRA,2021-22,Human Labour* (Man Hrs.),5.4,Human Labour* (Man Hrs.),,Uttar Pradesh,428.66
+BAJRA,2021-22,Animal Labour (Pair Hrs.),5.5,Animal Labour (Pair Hrs.),,Gujarat,4.45
+BAJRA,2021-22,Animal Labour (Pair Hrs.),5.5,Animal Labour (Pair Hrs.),,Haryana,0.35
+BAJRA,2021-22,Animal Labour (Pair Hrs.),5.5,Animal Labour (Pair Hrs.),,Maharastra,11.91
+BAJRA,2021-22,Animal Labour (Pair Hrs.),5.5,Animal Labour (Pair Hrs.),,Rajasthan,0.03
+BAJRA,2021-22,Animal Labour (Pair Hrs.),5.5,Animal Labour (Pair Hrs.),,Uttar Pradesh,0.1
+BAJRA,2021-22,Seed (Kg.),6.1,Seed (Kg.),,Gujarat,386.06
+BAJRA,2021-22,Seed (Kg.),6.1,Seed (Kg.),,Haryana,227.56
+BAJRA,2021-22,Seed (Kg.),6.1,Seed (Kg.),,Maharastra,320.64
+BAJRA,2021-22,Seed (Kg.),6.1,Seed (Kg.),,Rajasthan,224.54
+BAJRA,2021-22,Seed (Kg.),6.1,Seed (Kg.),,Uttar Pradesh,331.26
+BAJRA,2021-22,Fertilizer (Kg. Nutrients),6.2,Fertilizer (Kg. Nutrients),,Gujarat,24.79
+BAJRA,2021-22,Fertilizer (Kg. Nutrients),6.2,Fertilizer (Kg. Nutrients),,Haryana,25.35
+BAJRA,2021-22,Fertilizer (Kg. Nutrients),6.2,Fertilizer (Kg. Nutrients),,Maharastra,29.7
+BAJRA,2021-22,Fertilizer (Kg. Nutrients),6.2,Fertilizer (Kg. Nutrients),,Rajasthan,23.74
+BAJRA,2021-22,Fertilizer (Kg. Nutrients),6.2,Fertilizer (Kg. Nutrients),,Uttar Pradesh,16.12
+BAJRA,2021-22,Manure (Qtl.),6.3,Manure (Qtl.),,Gujarat,128.25
+BAJRA,2021-22,Manure (Qtl.),6.3,Manure (Qtl.),,Haryana,0.0
+BAJRA,2021-22,Manure (Qtl.),6.3,Manure (Qtl.),,Maharastra,400.05
+BAJRA,2021-22,Manure (Qtl.),6.3,Manure (Qtl.),,Rajasthan,84.62
+BAJRA,2021-22,Manure (Qtl.),6.3,Manure (Qtl.),,Uttar Pradesh,0.0
+BAJRA,2021-22,Human Labour (Man Hrs.),6.4,Human Labour (Man Hrs.),,Gujarat,41.82
+BAJRA,2021-22,Human Labour (Man Hrs.),6.4,Human Labour (Man Hrs.),,Haryana,65.38
+BAJRA,2021-22,Human Labour (Man Hrs.),6.4,Human Labour (Man Hrs.),,Maharastra,46.0
+BAJRA,2021-22,Human Labour (Man Hrs.),6.4,Human Labour (Man Hrs.),,Rajasthan,59.12
+BAJRA,2021-22,Human Labour (Man Hrs.),6.4,Human Labour (Man Hrs.),,Uttar Pradesh,42.07
+BAJRA,2021-22,Animal Labour (Pair Hrs.),6.5,Animal Labour (Pair Hrs.),,Gujarat,163.63
+BAJRA,2021-22,Animal Labour (Pair Hrs.),6.5,Animal Labour (Pair Hrs.),,Haryana,10.26
+BAJRA,2021-22,Animal Labour (Pair Hrs.),6.5,Animal Labour (Pair Hrs.),,Maharastra,144.78
+BAJRA,2021-22,Animal Labour (Pair Hrs.),6.5,Animal Labour (Pair Hrs.),,Rajasthan,289.63
+BAJRA,2021-22,Animal Labour (Pair Hrs.),6.5,Animal Labour (Pair Hrs.),,Uttar Pradesh,200.81
+BAJRA,2021-22,Implicit Rate (Rs./Qtl.),7,Implicit Rate (Rs./Qtl.),,Gujarat,2117.51
+BAJRA,2021-22,Implicit Rate (Rs./Qtl.),7,Implicit Rate (Rs./Qtl.),,Haryana,2029.86
+BAJRA,2021-22,Implicit Rate (Rs./Qtl.),7,Implicit Rate (Rs./Qtl.),,Maharastra,2096.02
+BAJRA,2021-22,Implicit Rate (Rs./Qtl.),7,Implicit Rate (Rs./Qtl.),,Rajasthan,1517.49
+BAJRA,2021-22,Implicit Rate (Rs./Qtl.),7,Implicit Rate (Rs./Qtl.),,Uttar Pradesh,1542.81
+BAJRA,2021-22,Number of Holdings in Sample,8.1,Number of Holdings in Sample,,Gujarat,99.0
+BAJRA,2021-22,Number of Holdings in Sample,8.1,Number of Holdings in Sample,,Haryana,78.0
+BAJRA,2021-22,Number of Holdings in Sample,8.1,Number of Holdings in Sample,,Maharastra,32.0
+BAJRA,2021-22,Number of Holdings in Sample,8.1,Number of Holdings in Sample,,Rajasthan,288.0
+BAJRA,2021-22,Number of Holdings in Sample,8.1,Number of Holdings in Sample,,Uttar Pradesh,103.0
+BAJRA,2021-22,Number of Tehsils in Sample,8.2,Number of Tehsils in Sample,,Gujarat,20.0
+BAJRA,2021-22,Number of Tehsils in Sample,8.2,Number of Tehsils in Sample,,Haryana,14.0
+BAJRA,2021-22,Number of Tehsils in Sample,8.2,Number of Tehsils in Sample,,Maharastra,14.0
+BAJRA,2021-22,Number of Tehsils in Sample,8.2,Number of Tehsils in Sample,,Rajasthan,38.0
+BAJRA,2021-22,Number of Tehsils in Sample,8.2,Number of Tehsils in Sample,,Uttar Pradesh,20.0
+BAJRA,2021-22,Derived Yield (Qtl./Hectare),9,Derived Yield (Qtl./Hectare),,Gujarat,27.73
+BAJRA,2021-22,Derived Yield (Qtl./Hectare),9,Derived Yield (Qtl./Hectare),,Haryana,14.34
+BAJRA,2021-22,Derived Yield (Qtl./Hectare),9,Derived Yield (Qtl./Hectare),,Maharastra,26.34
+BAJRA,2021-22,Derived Yield (Qtl./Hectare),9,Derived Yield (Qtl./Hectare),,Rajasthan,10.86
+BAJRA,2021-22,Derived Yield (Qtl./Hectare),9,Derived Yield (Qtl./Hectare),,Uttar Pradesh,18.91
+BAJRA,2021-22,Family,10.1,Family,,Gujarat,326.68
+BAJRA,2021-22,Family,10.1,Family,,Haryana,162.09
+BAJRA,2021-22,Family,10.1,Family,,Maharastra,340.03
+BAJRA,2021-22,Family,10.1,Family,,Rajasthan,271.45
+BAJRA,2021-22,Family,10.1,Family,,Uttar Pradesh,227.44
+BAJRA,2021-22,Attached,10.2,Attached,,Gujarat,0.19
+BAJRA,2021-22,Attached,10.2,Attached,,Haryana,0.0
+BAJRA,2021-22,Attached,10.2,Attached,,Maharastra,20.24
+BAJRA,2021-22,Attached,10.2,Attached,,Rajasthan,0.05
+BAJRA,2021-22,Attached,10.2,Attached,,Uttar Pradesh,0.0
+BAJRA,2021-22,Casual,10.3,Casual,,Gujarat,341.67
+BAJRA,2021-22,Casual,10.3,Casual,,Haryana,85.13
+BAJRA,2021-22,Casual,10.3,Casual,,Maharastra,310.35
+BAJRA,2021-22,Casual,10.3,Casual,,Rajasthan,73.68
+BAJRA,2021-22,Casual,10.3,Casual,,Uttar Pradesh,201.22
+BAJRA,2021-22,Total,10.4,Total,,Gujarat,668.54
+BAJRA,2021-22,Total,10.4,Total,,Haryana,247.22
+BAJRA,2021-22,Total,10.4,Total,,Maharastra,670.62
+BAJRA,2021-22,Total,10.4,Total,,Rajasthan,345.18
+BAJRA,2021-22,Total,10.4,Total,,Uttar Pradesh,428.66
+BAJRA,2021-22,Operational Cost,11,Operational Cost,,Gujarat,51552.58
+BAJRA,2021-22,Operational Cost,11,Operational Cost,,Haryana,30605.84
+BAJRA,2021-22,Operational Cost,11,Operational Cost,,Maharastra,58926.15
+BAJRA,2021-22,Operational Cost,11,Operational Cost,,Rajasthan,31617.69
+BAJRA,2021-22,Operational Cost,11,Operational Cost,,Uttar Pradesh,29007.83
+BAJRA,2021-22,Human Labour,11.1.1,Human Labour,Family,Gujarat,13593.74
+BAJRA,2021-22,Human Labour,11.1.1,Human Labour,Family,Haryana,10517.55
+BAJRA,2021-22,Human Labour,11.1.1,Human Labour,Family,Maharastra,16117.57
+BAJRA,2021-22,Human Labour,11.1.1,Human Labour,Family,Rajasthan,15667.45
+BAJRA,2021-22,Human Labour,11.1.1,Human Labour,Family,Uttar Pradesh,9964.46
+BAJRA,2021-22,Attached,11.1.2,Attached,,Gujarat,5.57
+BAJRA,2021-22,Attached,11.1.2,Attached,,Haryana,0.0
+BAJRA,2021-22,Attached,11.1.2,Attached,,Maharastra,874.23
+BAJRA,2021-22,Attached,11.1.2,Attached,,Rajasthan,2.88
+BAJRA,2021-22,Attached,11.1.2,Attached,,Uttar Pradesh,0.0
+BAJRA,2021-22,Casual,11.1.3,Casual,,Gujarat,14359.8
+BAJRA,2021-22,Casual,11.1.3,Casual,,Haryana,5645.85
+BAJRA,2021-22,Casual,11.1.3,Casual,,Maharastra,13856.44
+BAJRA,2021-22,Casual,11.1.3,Casual,,Rajasthan,4738.66
+BAJRA,2021-22,Casual,11.1.3,Casual,,Uttar Pradesh,8070.74
+BAJRA,2021-22,Total,11.1.4,Total,,Gujarat,27959.11
+BAJRA,2021-22,Total,11.1.4,Total,,Haryana,16163.4
+BAJRA,2021-22,Total,11.1.4,Total,,Maharastra,30848.24
+BAJRA,2021-22,Total,11.1.4,Total,,Rajasthan,20408.99
+BAJRA,2021-22,Total,11.1.4,Total,,Uttar Pradesh,18035.2
+BAJRA,2021-22,Animal Labour,11.2.1,Animal Labour,Hired,Gujarat,608.33
+BAJRA,2021-22,Animal Labour,11.2.1,Animal Labour,Hired,Haryana,0.0
+BAJRA,2021-22,Animal Labour,11.2.1,Animal Labour,Hired,Maharastra,835.03
+BAJRA,2021-22,Animal Labour,11.2.1,Animal Labour,Hired,Rajasthan,0.0
+BAJRA,2021-22,Animal Labour,11.2.1,Animal Labour,Hired,Uttar Pradesh,0.0
+BAJRA,2021-22,Owned,11.2.2,Owned,,Gujarat,119.68
+BAJRA,2021-22,Owned,11.2.2,Owned,,Haryana,3.62
+BAJRA,2021-22,Owned,11.2.2,Owned,,Maharastra,889.07
+BAJRA,2021-22,Owned,11.2.2,Owned,,Rajasthan,9.43
+BAJRA,2021-22,Owned,11.2.2,Owned,,Uttar Pradesh,20.03
+BAJRA,2021-22,Total,11.2.3,Total,,Gujarat,728.01
+BAJRA,2021-22,Total,11.2.3,Total,,Haryana,3.62
+BAJRA,2021-22,Total,11.2.3,Total,,Maharastra,1724.1
+BAJRA,2021-22,Total,11.2.3,Total,,Rajasthan,9.43
+BAJRA,2021-22,Total,11.2.3,Total,,Uttar Pradesh,20.03
+BAJRA,2021-22,Machine Labour,11.3.1,Machine Labour,Hired,Gujarat,7279.64
+BAJRA,2021-22,Machine Labour,11.3.1,Machine Labour,Hired,Haryana,7171.51
+BAJRA,2021-22,Machine Labour,11.3.1,Machine Labour,Hired,Maharastra,14150.56
+BAJRA,2021-22,Machine Labour,11.3.1,Machine Labour,Hired,Rajasthan,6274.14
+BAJRA,2021-22,Machine Labour,11.3.1,Machine Labour,Hired,Uttar Pradesh,6620.34
+BAJRA,2021-22,Owned,11.3.2,Owned,,Gujarat,2264.19
+BAJRA,2021-22,Owned,11.3.2,Owned,,Haryana,1718.74
+BAJRA,2021-22,Owned,11.3.2,Owned,,Maharastra,2909.02
+BAJRA,2021-22,Owned,11.3.2,Owned,,Rajasthan,1205.03
+BAJRA,2021-22,Owned,11.3.2,Owned,,Uttar Pradesh,366.1
+BAJRA,2021-22,Total,11.3.3,Total,,Gujarat,9543.83
+BAJRA,2021-22,Total,11.3.3,Total,,Haryana,8890.25
+BAJRA,2021-22,Total,11.3.3,Total,,Maharastra,17059.58
+BAJRA,2021-22,Total,11.3.3,Total,,Rajasthan,7479.17
+BAJRA,2021-22,Total,11.3.3,Total,,Uttar Pradesh,6986.44
+BAJRA,2021-22,Seed,11.4,Seed,,Gujarat,2613.06
+BAJRA,2021-22,Seed,11.4,Seed,,Haryana,996.42
+BAJRA,2021-22,Seed,11.4,Seed,,Maharastra,1312.83
+BAJRA,2021-22,Seed,11.4,Seed,,Rajasthan,1198.91
+BAJRA,2021-22,Seed,11.4,Seed,,Uttar Pradesh,1640.5
+BAJRA,2021-22,Fertilizer & Manure,11.5.1,Fertilizer & Manure,Fertilizer,Gujarat,3851.58
+BAJRA,2021-22,Fertilizer & Manure,11.5.1,Fertilizer & Manure,Fertilizer,Haryana,2432.95
+BAJRA,2021-22,Fertilizer & Manure,11.5.1,Fertilizer & Manure,Fertilizer,Maharastra,3968.84
+BAJRA,2021-22,Fertilizer & Manure,11.5.1,Fertilizer & Manure,Fertilizer,Rajasthan,732.89
+BAJRA,2021-22,Fertilizer & Manure,11.5.1,Fertilizer & Manure,Fertilizer,Uttar Pradesh,955.79
+BAJRA,2021-22,Manure,11.5.2,Manure,,Gujarat,720.48
+BAJRA,2021-22,Manure,11.5.2,Manure,,Haryana,3.13
+BAJRA,2021-22,Manure,11.5.2,Manure,,Maharastra,354.8
+BAJRA,2021-22,Manure,11.5.2,Manure,,Rajasthan,351.57
+BAJRA,2021-22,Manure,11.5.2,Manure,,Uttar Pradesh,0.0
+BAJRA,2021-22,Total,11.5.3,Total,,Gujarat,4572.06
+BAJRA,2021-22,Total,11.5.3,Total,,Haryana,2436.08
+BAJRA,2021-22,Total,11.5.3,Total,,Maharastra,4323.64
+BAJRA,2021-22,Total,11.5.3,Total,,Rajasthan,1084.46
+BAJRA,2021-22,Total,11.5.3,Total,,Uttar Pradesh,955.79
+BAJRA,2021-22,Insecticides,11.6,Insecticides,,Gujarat,176.76
+BAJRA,2021-22,Insecticides,11.6,Insecticides,,Haryana,177.12
+BAJRA,2021-22,Insecticides,11.6,Insecticides,,Maharastra,34.64
+BAJRA,2021-22,Insecticides,11.6,Insecticides,,Rajasthan,62.44
+BAJRA,2021-22,Insecticides,11.6,Insecticides,,Uttar Pradesh,53.64
+BAJRA,2021-22,Irrigation Charges,11.7,Irrigation Charges,,Gujarat,4623.18
+BAJRA,2021-22,Irrigation Charges,11.7,Irrigation Charges,,Haryana,1309.76
+BAJRA,2021-22,Irrigation Charges,11.7,Irrigation Charges,,Maharastra,2277.78
+BAJRA,2021-22,Irrigation Charges,11.7,Irrigation Charges,,Rajasthan,863.13
+BAJRA,2021-22,Irrigation Charges,11.7,Irrigation Charges,,Uttar Pradesh,718.0
+BAJRA,2021-22,Crop Insurance,11.8,Crop Insurance,,Gujarat,0.0
+BAJRA,2021-22,Crop Insurance,11.8,Crop Insurance,,Haryana,0.0
+BAJRA,2021-22,Crop Insurance,11.8,Crop Insurance,,Maharastra,0.0
+BAJRA,2021-22,Crop Insurance,11.8,Crop Insurance,,Rajasthan,0.0
+BAJRA,2021-22,Crop Insurance,11.8,Crop Insurance,,Uttar Pradesh,0.0
+BAJRA,2021-22,Miscellaneous,11.9,Miscellaneous,,Gujarat,186.32
+BAJRA,2021-22,Miscellaneous,11.9,Miscellaneous,,Haryana,20.47
+BAJRA,2021-22,Miscellaneous,11.9,Miscellaneous,,Maharastra,48.12
+BAJRA,2021-22,Miscellaneous,11.9,Miscellaneous,,Rajasthan,27.83
+BAJRA,2021-22,Miscellaneous,11.9,Miscellaneous,,Uttar Pradesh,21.17
+BAJRA,2021-22,Interest on Working Capital,11.10,Interest on Working Capital,,Gujarat,1150.25
+BAJRA,2021-22,Interest on Working Capital,11.10,Interest on Working Capital,,Haryana,608.72
+BAJRA,2021-22,Interest on Working Capital,11.10,Interest on Working Capital,,Maharastra,1297.22
+BAJRA,2021-22,Interest on Working Capital,11.10,Interest on Working Capital,,Rajasthan,483.33
+BAJRA,2021-22,Interest on Working Capital,11.10,Interest on Working Capital,,Uttar Pradesh,577.06
+BAJRA,2021-22,Fixed Costs,12,Fixed Costs,,Gujarat,16743.92
+BAJRA,2021-22,Fixed Costs,12,Fixed Costs,,Haryana,12944.98
+BAJRA,2021-22,Fixed Costs,12,Fixed Costs,,Maharastra,14000.34
+BAJRA,2021-22,Fixed Costs,12,Fixed Costs,,Rajasthan,7926.36
+BAJRA,2021-22,Fixed Costs,12,Fixed Costs,,Uttar Pradesh,14678.55
+BAJRA,2021-22,Rental Value of Owned Land,12.1,Rental Value of Owned Land,,Gujarat,13662.48
+BAJRA,2021-22,Rental Value of Owned Land,12.1,Rental Value of Owned Land,,Haryana,10151.98
+BAJRA,2021-22,Rental Value of Owned Land,12.1,Rental Value of Owned Land,,Maharastra,9995.1
+BAJRA,2021-22,Rental Value of Owned Land,12.1,Rental Value of Owned Land,,Rajasthan,5259.77
+BAJRA,2021-22,Rental Value of Owned Land,12.1,Rental Value of Owned Land,,Uttar Pradesh,11329.98
+BAJRA,2021-22,Rent Paid For Leased-in-Land,12.2,Rent Paid For Leased-in-Land,,Gujarat,0.0
+BAJRA,2021-22,Rent Paid For Leased-in-Land,12.2,Rent Paid For Leased-in-Land,,Haryana,160.65
+BAJRA,2021-22,Rent Paid For Leased-in-Land,12.2,Rent Paid For Leased-in-Land,,Maharastra,0.0
+BAJRA,2021-22,Rent Paid For Leased-in-Land,12.2,Rent Paid For Leased-in-Land,,Rajasthan,51.11
+BAJRA,2021-22,Rent Paid For Leased-in-Land,12.2,Rent Paid For Leased-in-Land,,Uttar Pradesh,1556.87
+BAJRA,2021-22,"Land Revenue, Taxes, Cesses",12.3,"Land Revenue, Taxes, Cesses",,Gujarat,3.51
+BAJRA,2021-22,"Land Revenue, Taxes, Cesses",12.3,"Land Revenue, Taxes, Cesses",,Haryana,0.0
+BAJRA,2021-22,"Land Revenue, Taxes, Cesses",12.3,"Land Revenue, Taxes, Cesses",,Maharastra,28.63
+BAJRA,2021-22,"Land Revenue, Taxes, Cesses",12.3,"Land Revenue, Taxes, Cesses",,Rajasthan,0.58
+BAJRA,2021-22,"Land Revenue, Taxes, Cesses",12.3,"Land Revenue, Taxes, Cesses",,Uttar Pradesh,3.06
+BAJRA,2021-22,Depreciation on Implements & Farm Building,12.4,Depreciation on Implements & Farm Building,,Gujarat,231.12
+BAJRA,2021-22,Depreciation on Implements & Farm Building,12.4,Depreciation on Implements & Farm Building,,Haryana,356.25
+BAJRA,2021-22,Depreciation on Implements & Farm Building,12.4,Depreciation on Implements & Farm Building,,Maharastra,371.66
+BAJRA,2021-22,Depreciation on Implements & Farm Building,12.4,Depreciation on Implements & Farm Building,,Rajasthan,393.89
+BAJRA,2021-22,Depreciation on Implements & Farm Building,12.4,Depreciation on Implements & Farm Building,,Uttar Pradesh,352.66
+BAJRA,2021-22,Interest on Fixed Capital,12.5,Interest on Fixed Capital,,Gujarat,2846.81
+BAJRA,2021-22,Interest on Fixed Capital,12.5,Interest on Fixed Capital,,Haryana,2276.1
+BAJRA,2021-22,Interest on Fixed Capital,12.5,Interest on Fixed Capital,,Maharastra,3604.95
+BAJRA,2021-22,Interest on Fixed Capital,12.5,Interest on Fixed Capital,,Rajasthan,2221.01
+BAJRA,2021-22,Interest on Fixed Capital,12.5,Interest on Fixed Capital,,Uttar Pradesh,1435.98
+BAJRA,2021-22,Total Cost [11+12],13,Total Cost [11+12],,Gujarat,68296.5
+BAJRA,2021-22,Total Cost [11+12],13,Total Cost [11+12],,Haryana,43550.82
+BAJRA,2021-22,Total Cost [11+12],13,Total Cost [11+12],,Maharastra,72926.49
+BAJRA,2021-22,Total Cost [11+12],13,Total Cost [11+12],,Rajasthan,39544.05
+BAJRA,2021-22,Total Cost [11+12],13,Total Cost [11+12],,Uttar Pradesh,43686.38

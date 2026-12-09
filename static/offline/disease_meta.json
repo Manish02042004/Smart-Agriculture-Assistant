@@ -1,0 +1,143 @@
+{
+  "labels": [
+    "Corn___Common_Rust",
+    "Corn___Gray_Leaf_Spot",
+    "Corn___Healthy",
+    "Corn___Northern_Leaf_Blight",
+    "Potato___Early_Blight",
+    "Potato___Healthy",
+    "Potato___Late_Blight",
+    "Rice___Brown_Spot",
+    "Rice___Healthy",
+    "Rice___Leaf_Blast",
+    "Rice___Neck_Blast",
+    "Sugarcane_Bacterial Blight",
+    "Sugarcane_Healthy",
+    "Sugarcane_Red Rot",
+    "Wheat___Brown_Rust",
+    "Wheat___Healthy",
+    "Wheat___Yellow_Rust"
+  ],
+  "image_size": [
+    224,
+    224
+  ],
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "confidence_threshold": 0.55,
+  "tta_views": [
+    [
+      256,
+      false
+    ],
+    [
+      256,
+      true
+    ],
+    [
+      224,
+      false
+    ],
+    [
+      224,
+      true
+    ]
+  ],
+  "margin_threshold": 0.1,
+  "agreement_threshold": 0.75,
+  "info": {
+    "corn|common_rust": {
+      "symptoms": "Small cinnamon-brown powdery pustules scattered on both surfaces of the leaf. Pustules rupture and release reddish-brown spores.",
+      "prevention": "Grow rust-resistant hybrids, sow early so the crop escapes the worst period, and clear volunteer maize plants between seasons.",
+      "management": "Remove badly affected lower leaves, keep the crop well fed but avoid excess nitrogen, and rotate away from maize for a season."
+    },
+    "corn|gray_leaf_spot": {
+      "symptoms": "Long, narrow rectangular grey-to-tan lesions that run parallel to the leaf veins and later join together, blighting the leaf.",
+      "prevention": "Use tolerant hybrids, rotate with a non-cereal crop, and plough crop residue back into the soil to speed up its breakdown.",
+      "management": "Improve air movement between plants, avoid continuous maize, and manage irrigation so the canopy does not stay wet for long."
+    },
+    "corn|northern_leaf_blight": {
+      "symptoms": "Long cigar-shaped grey-green lesions, 3-15 cm, that turn tan. They start on the lower leaves and move upwards.",
+      "prevention": "Plant resistant hybrids and rotate the field out of maize for at least one season.",
+      "management": "Remove and destroy infected residue after harvest, and avoid working in a wet field, which spreads the spores."
+    },
+    "corn|healthy": {
+      "symptoms": "No disease symptoms detected. Leaves look uniformly green with no lesions, pustules or discolouration.",
+      "prevention": "Keep up balanced fertilisation, timely irrigation and regular field scouting so problems are spotted early.",
+      "management": "No action needed. Continue normal crop care and re-check the field every week."
+    },
+    "potato|early_blight": {
+      "symptoms": "Dark brown spots with concentric rings (target-board pattern) on older leaves first, often with a yellow halo around each spot.",
+      "prevention": "Use certified disease-free seed tubers, rotate away from potato and tomato, and space plants for good airflow.",
+      "management": "Remove and destroy affected leaves, water at the base rather than overhead, and keep the crop well nourished."
+    },
+    "potato|late_blight": {
+      "symptoms": "Water-soaked grey-green patches that quickly turn brown-black, often with a white mouldy growth on the underside in humid weather.",
+      "prevention": "Plant certified seed, avoid dense planting, and earth up ridges well so the tubers are protected.",
+      "management": "This spreads very fast in cool wet weather. Act immediately: remove infected plants, cut and destroy the haulm if needed, and contact your local agriculture officer or KVK for the current recommended control."
+    },
+    "potato|healthy": {
+      "symptoms": "No disease symptoms detected. Leaf colour is even and there are no lesions on the leaflets.",
+      "prevention": "Use certified seed tubers each season, rotate crops and store tubers in a cool, dry, ventilated place.",
+      "management": "No action needed. Keep scouting, especially in humid spells."
+    },
+    "rice|brown_spot": {
+      "symptoms": "Oval to round brown spots with a dark rim and a lighter centre on the leaves, which can merge and dry the leaf.",
+      "prevention": "Use clean seed, treat seed before sowing, and avoid a deficiency of potassium or silicon in the soil.",
+      "management": "Drain the field for a short period, apply balanced fertiliser and remove badly affected stubble after harvest."
+    },
+    "rice|leaf_blast": {
+      "symptoms": "Spindle-shaped (diamond) lesions with a grey-white centre and a brown border, sometimes with a yellow halo.",
+      "prevention": "Grow resistant varieties and avoid very high nitrogen doses, which make the plant more susceptible.",
+      "management": "Maintain a shallow water layer, stop extra nitrogen for now, and remove infected residue from the field."
+    },
+    "rice|neck_blast": {
+      "symptoms": "Brown-black rot at the neck of the panicle, which makes the panicle bend over and the grains stay chaffy and unfilled.",
+      "prevention": "Use resistant varieties, sow at the recommended time and avoid excess nitrogen at the booting stage.",
+      "management": "Once the neck is infected the grain loss is already high - remove infected panicles and consult your local agriculture officer about the control recommended for your area."
+    },
+    "rice|healthy": {
+      "symptoms": "No disease symptoms detected. Leaves are a uniform green with no spots or lesions.",
+      "prevention": "Keep the water level steady, split the nitrogen into doses and scout the field regularly.",
+      "management": "No action needed. Continue normal crop care."
+    },
+    "sugarcane|bacterial_blight": {
+      "symptoms": "Water-soaked stripes on the leaf which dry to pale brown, and the young shoot may rot and die. A cut stem shows a dull discoloured area.",
+      "prevention": "Plant healthy setts from a disease-free nursery and rotate with a non-sugarcane crop.",
+      "management": "Uproot and destroy infected clumps, avoid cutting seed from an affected field, and improve field drainage."
+    },
+    "sugarcane|red_rot": {
+      "symptoms": "Yellowing and drying of the leaves from the third or fourth leaf inwards, and a cut cane shows reddened tissue with white patches across it and a smell like vinegar or alcohol.",
+      "prevention": "Use disease-free setts, treat setts before planting and follow a crop rotation.",
+      "management": "Red rot is soil and planting-material borne and it spreads fast. Remove and burn affected clumps - do not leave them in the field - and take advice from your local agriculture officer before replanting."
+    },
+    "sugarcane|healthy": {
+      "symptoms": "No disease symptoms detected. Leaves are evenly green and the cane is firm.",
+      "prevention": "Plant healthy setts and keep the field free of standing water.",
+      "management": "No action needed. Continue normal crop care."
+    },
+    "wheat|brown_rust": {
+      "symptoms": "Small round orange-brown pustules scattered at random over the leaf surface and the leaf sheath, giving a rusty look.",
+      "prevention": "Grow rust-resistant varieties and sow at the recommended time for your region.",
+      "management": "Monitor the field closely - brown rust can build up quickly in warm humid weather. Ask your local agriculture officer about the rust advisory for your area."
+    },
+    "wheat|yellow_rust": {
+      "symptoms": "Bright yellow powdery pustules arranged in lines along the leaf veins, mostly on the upper surface.",
+      "prevention": "Use resistant varieties, avoid late sowing and avoid excess nitrogen.",
+      "management": "Yellow rust spreads very fast in cool moist weather. Report it to your local agriculture officer or KVK early and follow the regional advisory."
+    },
+    "wheat|healthy": {
+      "symptoms": "No disease symptoms detected. Leaves are evenly green with no pustules or blotches.",
+      "prevention": "Sow improved varieties at the right time and follow a cereal-pulse rotation.",
+      "management": "No action needed. Keep scouting, particularly after rain."
+    }
+  }
+}

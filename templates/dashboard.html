@@ -1,0 +1,143 @@
+{% extends "base.html" %}
+{% block title %}Dashboard - Smart Agriculture Assistant{% endblock %}
+
+{% block content %}
+<div class="page-head">
+  <h1>Hello, {{ user.name or user.email }}</h1>
+  <p>Your saved farm details and your most recent crop and disease results.</p>
+</div>
+
+
+<section class="section">
+  <h2>Farm details</h2>
+  <p class="muted">
+    These details are filled into the Crop Recommendation and Profitability
+    forms for you, so you do not have to type them every time.
+  </p>
+
+  <div class="card">
+    <form method="post" action="{{ url_for('save_farm_profile') }}">
+      <div class="grid">
+
+        <div class="field">
+          <label for="full_name">Full name</label>
+          <input type="text" id="full_name" name="full_name"
+                 value="{{ profile.full_name if profile else '' }}" />
+        </div>
+
+        <div class="field">
+          <label for="state">State</label>
+          <input type="text" id="state" name="state"
+                 value="{{ profile.state if profile else '' }}" placeholder="e.g. Maharashtra" />
+        </div>
+
+        <div class="field">
+          <label for="district">District / village</label>
+          <input type="text" id="district" name="district"
+                 value="{{ profile.district if profile else '' }}" placeholder="e.g. Nashik" />
+        </div>
+
+        <div class="field">
+          <label for="farm_area_acres">Farm area <span class="hint">(acres)</span></label>
+          <input type="number" step="0.01" min="0" id="farm_area_acres" name="farm_area_acres"
+                 value="{{ profile.farm_area_acres if profile else '' }}" />
+        </div>
+
+        <div class="field">
+          <label for="soil_type">Soil type</label>
+          <input type="text" id="soil_type" name="soil_type"
+                 value="{{ profile.soil_type if profile else '' }}" placeholder="e.g. Black" />
+        </div>
+
+        <div class="field">
+          <label for="soil_texture">Soil texture</label>
+          <input type="text" id="soil_texture" name="soil_texture"
+                 value="{{ profile.soil_texture if profile else '' }}" placeholder="e.g. Loamy" />
+        </div>
+
+        <div class="field">
+          <label for="elevation_m">Elevation <span class="hint">(metres, if known)</span></label>
+          <input type="number" step="1" min="0" id="elevation_m" name="elevation_m"
+                 value="{{ profile.elevation_m if profile else '' }}" />
+        </div>
+
+        <div class="field">
+          <label for="irrigation">Irrigation available</label>
+          <input type="text" id="irrigation" name="irrigation"
+                 value="{{ profile.irrigation if profile else '' }}" placeholder="Yes / No / Partial" />
+        </div>
+
+        <div class="field">
+          <label for="preferred_crop">Crop you usually grow</label>
+          <input type="text" id="preferred_crop" name="preferred_crop"
+                 value="{{ profile.preferred_crop if profile else '' }}" placeholder="e.g. Rice" />
+        </div>
+
+        <div class="field">
+          <label for="watch_crops">
+            Crops to follow on Market Prices <span class="hint">(comma separated)</span>
+          </label>
+          <input type="text" id="watch_crops" name="watch_crops"
+                 value="{{ profile.watch_crops if profile else '' }}"
+                 placeholder="e.g. Rice, Wheat, Onion" />
+        </div>
+
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="btn">Save farm details</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+
+<section class="section">
+  <h2>Recent results</h2>
+
+  <div class="stat-grid">
+    <div class="stat">
+      <span class="label">Saved results in total</span>
+      <span class="value">{{ total_predictions }}</span>
+    </div>
+    <div class="stat">
+      <span class="label">Farm details saved</span>
+      <span class="value">{{ "Yes" if profile else "Not yet" }}</span>
+    </div>
+  </div>
+
+  {% if predictions %}
+    <div class="table-wrap mt-2">
+      <table>
+        <thead>
+          <tr><th>Type</th><th>Result</th><th>Details</th><th>Saved at (UTC)</th></tr>
+        </thead>
+        <tbody>
+          {% for item in predictions %}
+            <tr>
+              <td>{{ "Crop" if item.kind == "crop" else "Disease" }}</td>
+              <td>{{ item.title }}</td>
+              <td>{{ item.summary }}</td>
+              <td class="nowrap">{{ item.created_at }}</td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    <a class="btn btn-outline" href="{{ url_for('history') }}">See all history</a>
+  {% endif %}
+</section>
+
+
+<section class="section">
+  <h2>Open a tool</h2>
+  <div class="btn-row">
+    <a class="btn" href="{{ url_for('crop_recommendation_page') }}">Crop Recommendation</a>
+    <a class="btn" href="{{ url_for('disease_detection_page') }}">Disease Detection</a>
+    <a class="btn btn-outline" href="{{ url_for('weather_page') }}">Weather</a>
+    <a class="btn btn-outline" href="{{ url_for('market_prices_page') }}">Market Prices</a>
+    <a class="btn btn-outline" href="{{ url_for('profitability_page') }}">Profitability</a>
+  </div>
+</section>
+
+{% endblock %}

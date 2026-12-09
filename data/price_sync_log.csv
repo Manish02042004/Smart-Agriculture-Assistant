@@ -1,0 +1,8 @@
+sync_id,sync_time_utc,source,dataset_file,rows_total,latest_arrival_date,states_covered,districts_covered,markets_covered,commodities_covered,unit,status,notes
+sync-0001,2026-10-22 10:02:16,AGMARKNET / data.gov.in (APMC daily arrivals),Mandi price dataset.csv,10182,2026-10-22,27,350,977,208,Rs./Quintal,ok,Offline import from the bundled APMC snapshot file
+sync-0002,2026-11-30 14:14:57,AGMARKNET / data.gov.in (APMC daily arrivals),Mandi price dataset.csv,29579,2026-11-30,5,213,1107,270,Rs./Quintal,ok,Offline import from the bundled APMC snapshot file
+sync-0003,2026-12-02 11:59:44,AGMARKNET / data.gov.in (APMC daily arrivals),Mandi price dataset.csv,29579,2026-11-30,5,213,1107,270,Rs./Quintal,ok,Offline import from the bundled APMC snapshot file
+sync-0004,2026-12-02 12:35:28,AGMARKNET / data.gov.in (APMC daily arrivals),Mandi price dataset.csv,29579,2026-11-30,5,213,1107,270,Rs./Quintal,ok,Offline import from the bundled APMC snapshot file
+sync-0005,2026-12-02 12:52:28,AGMARKNET / data.gov.in (APMC daily arrivals),Mandi price dataset.csv,29579,2026-11-30,5,213,1107,270,Rs./Quintal,ok,Offline import from the bundled APMC snapshot file
+sync-0006,2026-12-03 06:57:50,AGMARKNET / data.gov.in (APMC daily arrivals),Mandi price dataset.csv,29579,2026-11-30,5,213,1107,270,Rs./Quintal,ok,Offline import from the bundled APMC snapshot file
+sync-0007,2026-12-03 13:34:32,AGMARKNET / data.gov.in (APMC daily arrivals),Mandi price dataset.csv,29579,2026-11-30,5,213,1107,270,Rs./Quintal,ok,Offline import from the bundled APMC snapshot file

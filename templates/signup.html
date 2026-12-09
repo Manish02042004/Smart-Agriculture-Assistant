@@ -1,0 +1,125 @@
+{% extends "base.html" %}
+{% block title %}Sign Up - Smart Agriculture Assistant{% endblock %}
+
+{% block content %}
+<div class="page-head">
+  <h1>Create your account</h1>
+  <p>
+    An account lets you save your farm details and keep a history of your crop
+    and disease results. Sign up with an email address and a password.
+  </p>
+</div>
+
+{% if demo_mode %}
+
+  <div class="notice notice-info">
+    <strong>Demo sign-up.</strong>
+    {% if demo_page %}
+      You are on the demo page, so this works with no internet and no Firebase.
+      This account is kept in the website's own database
+      (<code>data/agriculture.db</code>).
+    {% else %}
+      Firebase is not configured, so this account is kept in the website's own
+      database instead. Fill in the Firebase values in
+      <code>.env</code> or <code>.env.local</code> to switch to real cloud
+      accounts.
+    {% endif %}
+    The password is stored as a one-way hash, never as plain text.
+  </div>
+
+  {% if error %}
+    <div class="notice notice-error">{{ error }}</div>
+  {% endif %}
+
+  <div class="card" style="max-width:520px">
+    <form method="post" action="{{ form_action }}">
+      <input type="hidden" name="next" value="{{ url_for('dashboard') }}" />
+
+      <div class="field">
+        <label for="fullName">Your name</label>
+        <input type="text" id="fullName" name="fullName" required
+               autocomplete="name" value="{{ typed.get('fullName', '') }}" />
+      </div>
+
+      <div class="field mt-1">
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email" required
+               autocomplete="email" value="{{ typed.get('email', '') }}" />
+      </div>
+
+      <div class="field mt-1">
+        <label for="password">Password <span class="hint">(at least 6 characters)</span></label>
+        <input type="password" id="password" name="password" required
+               minlength="6" autocomplete="new-password" />
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="btn">Sign up</button>
+      </div>
+    </form>
+
+    <p class="muted mt-2" style="margin-bottom:0">
+      Already have an account? <a href="{{ login_url }}">Log in here</a>.
+    </p>
+  </div>
+
+  <p class="muted small">
+    This demo login is for showing the project on one machine. It is not meant
+    for the open internet, and it uses no phone OTP because that would need a
+    real SMS provider.
+  </p>
+
+  {% if demo_page %}
+  <p class="muted small">
+    Want a real cloud account? <a href="{{ url_for('signup') }}">Use the normal
+    sign-up</a> instead.
+  </p>
+  {% endif %}
+
+{% else %}
+
+  <div class="card" style="max-width:520px">
+    <div id="authMessage" class="notice is-hidden"></div>
+
+    <form id="authForm" data-mode="signup" data-redirect="{{ url_for('dashboard') }}">
+      <div class="field">
+        <label for="fullName">Your name</label>
+        <input type="text" id="fullName" name="fullName" required autocomplete="name" />
+      </div>
+
+      <div class="field mt-1">
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email" required autocomplete="email" />
+      </div>
+
+      <div class="field mt-1">
+        <label for="password">Password <span class="hint">(at least 6 characters)</span></label>
+        <input type="password" id="password" name="password" required minlength="6" autocomplete="new-password" />
+      </div>
+
+      <div class="field mt-1">
+        <label for="confirmPassword">Confirm password</label>
+        <input type="password" id="confirmPassword" name="confirmPassword" required minlength="6" autocomplete="new-password" />
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" id="authSubmit" class="btn">Sign up</button>
+      </div>
+    </form>
+
+    <p class="muted mt-2" style="margin-bottom:0">
+      Already have an account? <a href="{{ url_for('login') }}">Log in here</a>.
+    </p>
+  </div>
+{% endif %}
+
+{% endblock %}
+
+{% block scripts %}
+{% if not demo_mode %}
+
+  <script src="{{ url_for('static', filename='js/auth.js') }}"></script>
+{% endif %}
+
+<script src="{{ url_for('static', filename='js/offline-auth.js') }}"></script>
+{% endblock %}

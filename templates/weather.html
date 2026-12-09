@@ -1,0 +1,168 @@
+{% extends "base.html" %}
+{% block title %}Weather - Smart Agriculture Assistant{% endblock %}
+
+{% block content %}
+<div class="page-head">
+  <h1>Weather</h1>
+</div>
+
+{% if not weather_configured %}
+  <div class="notice notice-warn">
+    <strong>Live weather is not set up yet.</strong>
+    Sign up for a free OpenWeatherMap API key, put it in your <code>.env</code>
+    file as <code>OPENWEATHER_API_KEY=...</code>, and restart the app.
+    New keys can take up to a couple of hours to start working.
+  </div>
+{% endif %}
+
+
+<div class="card">
+  <form method="get" action="{{ url_for('weather_page') }}" id="weatherForm">
+    <div class="grid">
+      <div class="field">
+        <label for="cityInput">City or district</label>
+        <input type="text" id="cityInput" name="city" value="{{ city or default_city }}"
+               placeholder="e.g. Nashik, Pune, Ludhiana" />
+      </div>
+    </div>
+    <div class="form-actions">
+      <button type="submit" class="btn" {{ 'disabled' if not weather_configured }}>Get weather</button>
+    </div>
+  </form>
+</div>
+
+<div id="offlineWeatherResult"></div>
+
+
+{% if data %}
+
+  {% if not data.ok %}
+    <div class="notice notice-error">{{ data.error }}</div>
+  {% else %}
+    <div class="card card-highlight">
+      <h2 style="margin-bottom:0.2rem">{{ data.city }}{% if data.country %}, {{ data.country }}{% endif %}</h2>
+      <p class="muted small" style="margin-bottom:0.8rem">
+        {{ data.description | capitalize }}
+      </p>
+
+      {% if data.from_cache %}
+        <div class="notice notice-warn">
+          <strong>Cached reading.</strong> The live weather service could not be
+          reached, so this is the last value saved by this app
+          ({{ data.fetched_at_utc }}). It is <strong>not</strong> the current
+          weather and may be out of date.
+        </div>
+      {% endif %}
+
+      <div class="btn-row">
+        <a class="btn btn-outline" href="{{ url_for('weather_page', city=city or data.city) }}">Refresh</a>
+      </div>
+
+      <div class="stat-grid">
+        <div class="stat">
+          <span class="label">Temperature</span>
+          <span class="value">{{ data.temperature_c }} &deg;C</span>
+        </div>
+        <div class="stat">
+          <span class="label">Feels like</span>
+          <span class="value">{{ data.feels_like_c }} &deg;C</span>
+        </div>
+        <div class="stat">
+          <span class="label">Humidity</span>
+          <span class="value">{{ data.humidity_pct }}%</span>
+        </div>
+        <div class="stat">
+          <span class="label">Wind speed</span>
+          <span class="value">{{ data.wind_speed_ms }} m/s</span>
+        </div>
+        <div class="stat">
+          <span class="label">Rain (last hour)</span>
+          <span class="value">
+            {% if data.rainfall_mm is not none %}{{ data.rainfall_mm }} mm{% else %}not reported{% endif %}
+          </span>
+        </div>
+        <div class="stat">
+          <span class="label">Annual rainfall (avg)</span>
+          <span class="value">
+            {% if data.annual_rainfall_mm is not none %}{{ data.annual_rainfall_mm }} mm{% else %}not available{% endif %}
+          </span>
+        </div>
+        <div class="stat">
+          <span class="label">Pressure</span>
+          <span class="value">{{ data.pressure_hpa }} hPa</span>
+        </div>
+      </div>
+
+      <p class="muted small" style="margin-top:0.6rem">
+        Annual rainfall is the long-term yearly average for this location, from
+        Open-Meteo's historical archive. It is a climate average, not today's rain.
+      </p>
+    </div>
+  {% endif %}
+
+
+  {% if not data.ok and data.cache %}
+    <div class="card card-soft">
+      <h3>Cached reading for {{ data.cache.city }}</h3>
+      <p class="muted small">
+        <strong>Cached data.</strong> This was saved at
+        {{ data.cache.fetched_at_utc }} and is shown only so you have something to
+        look at. It is <strong>not</strong> the current weather.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <tbody>
+            <tr><th>Temperature</th><td>{{ data.cache.temperature_c }} &deg;C</td></tr>
+            <tr><th>Humidity</th><td>{{ data.cache.humidity_pct }}%</td></tr>
+            <tr><th>Condition</th><td>{{ data.cache.condition }}</td></tr>
+            <tr><th>Observed at</th><td>{{ data.cache.observed_at }}</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  {% endif %}
+
+
+  {% set forecast_days = data.forecast if data.forecast else (data.cache.forecast if data.cache else none) %}
+  {% if forecast_days %}
+  <section class="section">
+    <h2>7-day forecast</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Day</th><th>Condition</th><th>Min</th><th>Max</th>
+            <th>Rain</th><th>Chance</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for day in forecast_days %}
+            <tr>
+              <td>
+                {{ day.weekday }}{% if day.is_today %} (today){% endif %}
+                <span class="muted small">{{ day.date_label }}</span>
+              </td>
+              <td>{{ day.condition }}</td>
+              <td>{% if day.temp_min_c is not none %}{{ day.temp_min_c }} &deg;C{% else %}-{% endif %}</td>
+              <td>{% if day.temp_max_c is not none %}{{ day.temp_max_c }} &deg;C{% else %}-{% endif %}</td>
+              <td>{% if day.rainfall_mm is not none %}{{ day.rainfall_mm }} mm{% else %}-{% endif %}</td>
+              <td>{% if day.rain_chance_pct is not none %}{{ day.rain_chance_pct }}%{% else %}-{% endif %}</td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </section>
+  {% endif %}
+
+{% elif not city %}
+  <div class="notice notice-info">
+    Type a city or district above and press <em>Get weather</em>.
+  </div>
+{% endif %}
+
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/offline-weather.js') }}"></script>
+{% endblock %}

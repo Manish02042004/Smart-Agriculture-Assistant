@@ -1,0 +1,190 @@
+{
+  "supported_crops": [
+    "Apple",
+    "Arecanut (Supari)",
+    "Bajra (Pearl Millet)",
+    "Banana",
+    "Barley",
+    "Black Gram (Urad)",
+    "Black Pepper",
+    "Bottle Gourd",
+    "Brinjal (Eggplant)",
+    "Cabbage",
+    "Carrot",
+    "Castor",
+    "Cauliflower",
+    "Chickpea (Chana)",
+    "Chilli",
+    "Coconut",
+    "Coffee",
+    "Cotton",
+    "Cowpea (Lobia)",
+    "Foxtail Millet",
+    "Garlic",
+    "Ginger",
+    "Grapes",
+    "Groundnut",
+    "Guava",
+    "Horse Gram (Kulthi)",
+    "Jute",
+    "Kidney Beans (Rajma)",
+    "Lentil (Masur)",
+    "Linseed",
+    "Maize",
+    "Mango",
+    "Moth Beans",
+    "Mung Bean (Moong)",
+    "Muskmelon",
+    "Mustard",
+    "Niger (Ramtil)",
+    "Okra (Bhindi)",
+    "Onion",
+    "Orange",
+    "Papaya",
+    "Pea",
+    "Pigeon Peas (Tur)",
+    "Pomegranate",
+    "Potato",
+    "Radish",
+    "Ragi (Finger Millet)",
+    "Rice",
+    "Safflower",
+    "Sesame (Til)",
+    "Sorghum (Jowar)",
+    "Soybean",
+    "Spinach",
+    "Sugarcane",
+    "Sunflower",
+    "Sweet Potato",
+    "Tapioca",
+    "Tomato",
+    "Tur (Arhar)",
+    "Turmeric",
+    "Watermelon",
+    "Wheat"
+  ],
+  "crops_with_government_data": [
+    "Bajra (Pearl Millet)"
+  ],
+  "cost_fields": [
+    {
+      "key": "seed_cost",
+      "label": "Seed"
+    },
+    {
+      "key": "fertilizer_cost",
+      "label": "Fertilizer"
+    },
+    {
+      "key": "pesticide_cost",
+      "label": "Pesticide / plant protection"
+    },
+    {
+      "key": "labour_cost",
+      "label": "Labour"
+    },
+    {
+      "key": "irrigation_cost",
+      "label": "Irrigation"
+    },
+    {
+      "key": "machinery_cost",
+      "label": "Machinery / tillage"
+    },
+    {
+      "key": "harvesting_cost",
+      "label": "Harvesting"
+    },
+    {
+      "key": "transport_cost",
+      "label": "Transport to market"
+    },
+    {
+      "key": "other_cost",
+      "label": "Other costs"
+    }
+  ],
+  "hectare_to_acre": 2.47105,
+  "reference": {
+    "Bajra (Pearl Millet)": {
+      "crop": "BAJRA (PEARL MILLET)",
+      "crop_year": "2021-22",
+      "source": "Directorate of Economics & Statistics, DA&FW - cost of cultivation estimates (published report)",
+      "unit": "Rupees per HECTARE",
+      "note": "Verified government figures. They are per hectare, and 1 hectare = 2.47105 acres.",
+      "hectare_to_acre": 2.47105,
+      "states": {
+        "Gujarat": {
+          "cost_a2_fl_per_hectare": 51787.22,
+          "cost_of_production_a2_fl_per_quintal": 1305.32,
+          "total_cost_per_hectare": 68296.5,
+          "operational_cost_per_hectare": 51552.58,
+          "fixed_cost_per_hectare": 16743.92,
+          "human_labour_per_hectare": 27959.11,
+          "machine_labour_per_hectare": 9543.83,
+          "seed_per_hectare": 2613.06,
+          "fertilizer_manure_per_hectare": 4572.06,
+          "insecticides_per_hectare": 176.76,
+          "irrigation_per_hectare": 4623.18,
+          "derived_yield_quintal_per_hectare": 27.73
+        },
+        "Haryana": {
+          "cost_a2_fl_per_hectare": 31122.75,
+          "cost_of_production_a2_fl_per_quintal": 1904.08,
+          "total_cost_per_hectare": 43550.82,
+          "operational_cost_per_hectare": 30605.84,
+          "fixed_cost_per_hectare": 12944.98,
+          "human_labour_per_hectare": 16163.4,
+          "machine_labour_per_hectare": 8890.25,
+          "seed_per_hectare": 996.42,
+          "fertilizer_manure_per_hectare": 2436.08,
+          "insecticides_per_hectare": 177.12,
+          "irrigation_per_hectare": 1309.76,
+          "derived_yield_quintal_per_hectare": 14.34
+        },
+        "Maharastra": {
+          "cost_a2_fl_per_hectare": 59326.39,
+          "cost_of_production_a2_fl_per_quintal": 1985.09,
+          "total_cost_per_hectare": 72926.49,
+          "operational_cost_per_hectare": 58926.15,
+          "fixed_cost_per_hectare": 14000.34,
+          "human_labour_per_hectare": 30848.24,
+          "machine_labour_per_hectare": 17059.58,
+          "seed_per_hectare": 1312.83,
+          "fertilizer_manure_per_hectare": 4323.64,
+          "insecticides_per_hectare": 34.64,
+          "irrigation_per_hectare": 2277.78,
+          "derived_yield_quintal_per_hectare": 26.34
+        },
+        "Rajasthan": {
+          "cost_a2_fl_per_hectare": 32063.26,
+          "cost_of_production_a2_fl_per_quintal": 1626.53,
+          "total_cost_per_hectare": 39544.05,
+          "operational_cost_per_hectare": 31617.69,
+          "fixed_cost_per_hectare": 7926.36,
+          "human_labour_per_hectare": 20408.99,
+          "machine_labour_per_hectare": 7479.17,
+          "seed_per_hectare": 1198.91,
+          "fertilizer_manure_per_hectare": 1084.46,
+          "insecticides_per_hectare": 62.44,
+          "irrigation_per_hectare": 863.13,
+          "derived_yield_quintal_per_hectare": 10.86
+        },
+        "Uttar Pradesh": {
+          "cost_a2_fl_per_hectare": 30920.41,
+          "cost_of_production_a2_fl_per_quintal": 1262.93,
+          "total_cost_per_hectare": 43686.38,
+          "operational_cost_per_hectare": 29007.83,
+          "fixed_cost_per_hectare": 14678.55,
+          "human_labour_per_hectare": 18035.2,
+          "machine_labour_per_hectare": 6986.44,
+          "seed_per_hectare": 1640.5,
+          "fertilizer_manure_per_hectare": 955.79,
+          "insecticides_per_hectare": 53.64,
+          "irrigation_per_hectare": 718.0,
+          "derived_yield_quintal_per_hectare": 18.91
+        }
+      }
+    }
+  }
+}

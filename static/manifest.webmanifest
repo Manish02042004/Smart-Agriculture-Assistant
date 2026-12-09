@@ -1,0 +1,18 @@
+{
+  "name": "Smart Agriculture Assistant",
+  "short_name": "Agri Assistant",
+  "description": "Crop recommendation, plant disease detection, weather, market prices and profitability for Indian farmers. A B.Tech CSE project.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2e7d32",
+  "icons": [
+    {
+      "src": "/static/img/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

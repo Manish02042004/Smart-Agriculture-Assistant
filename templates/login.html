@@ -1,0 +1,104 @@
+{% extends "base.html" %}
+{% block title %}Login - Smart Agriculture Assistant{% endblock %}
+
+{% block content %}
+<div class="page-head">
+  <h1>Log in</h1>
+  <p>Log in to open your Dashboard and see your saved results.</p>
+</div>
+
+{% if demo_mode %}
+
+  <div class="notice notice-info">
+    <strong>Demo login.</strong>
+    {% if demo_page %}
+      You are on the demo page, so this works with no internet and no Firebase.
+      These accounts are kept in the website's own database
+      (<code>data/agriculture.db</code>).
+    {% else %}
+      Firebase is not configured, so accounts are kept in the website's own
+      database instead.
+    {% endif %}
+    If you have not created one yet, <a href="{{ signup_url }}">sign up first</a>.
+  </div>
+
+  {% if error %}
+    <div class="notice notice-error">{{ error }}</div>
+  {% endif %}
+
+  <div class="card" style="max-width:520px">
+    <form method="post" action="{{ form_action }}">
+      <input type="hidden" name="next" value="{{ next_url or url_for('dashboard') }}" />
+
+      <div class="field">
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email" required
+               autocomplete="email" value="{{ typed_email }}" />
+      </div>
+
+      <div class="field mt-1">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required
+               autocomplete="current-password" />
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="btn">Log in</button>
+      </div>
+    </form>
+
+    <p class="muted mt-2" style="margin-bottom:0">
+      New here? <a href="{{ signup_url }}">Create an account</a>.
+    </p>
+  </div>
+
+  <p class="muted small">
+    Forgot the password? There is no reset email in demo mode &mdash; just create
+    a new account, or use a new email address.
+  </p>
+
+  {% if demo_page %}
+  <p class="muted small">
+    Have a Firebase account? <a href="{{ url_for('login') }}">Use the normal
+    login</a> instead.
+  </p>
+  {% endif %}
+
+{% else %}
+
+  <div class="card" style="max-width:520px">
+    <div id="authMessage" class="notice is-hidden"></div>
+
+    <form id="authForm" data-mode="login" data-redirect="{{ request.args.get('next') or url_for('dashboard') }}">
+      <div class="field">
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email" required autocomplete="email" />
+      </div>
+
+      <div class="field mt-1">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required autocomplete="current-password" />
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" id="authSubmit" class="btn">Log in</button>
+        <button type="button" id="forgotBtn" class="btn btn-outline">Forgot password?</button>
+      </div>
+    </form>
+
+    <p class="muted mt-2" style="margin-bottom:0">
+      New here? <a href="{{ url_for('signup') }}">Create an account</a>.
+    </p>
+  </div>
+{% endif %}
+
+{% endblock %}
+
+{% block scripts %}
+{% if not demo_mode %}
+
+  <script src="{{ url_for('static', filename='js/auth.js') }}"></script>
+{% endif %}
+
+<script src="{{ url_for('static', filename='js/offline-auth.js') }}"></script>
+{% endblock %}
