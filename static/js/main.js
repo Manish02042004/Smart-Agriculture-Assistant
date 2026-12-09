@@ -31,7 +31,16 @@ document.addEventListener("DOMContentLoaded", function () {
 
 if ("serviceWorker" in navigator) {
   window.addEventListener("load", function () {
-    navigator.serviceWorker.register("/static/service-worker.js").then(function () {
+    navigator.serviceWorker.getRegistrations().then(function (registrations) {
+      registrations.forEach(function (registration) {
+        var active = registration.active || registration.installing || registration.waiting;
+        if (active && active.scriptURL.indexOf("/static/service-worker.js") !== -1) {
+          registration.unregister();
+        }
+      });
+    });
+
+    navigator.serviceWorker.register("/service-worker.js", { scope: "/" }).then(function () {
 
 
 

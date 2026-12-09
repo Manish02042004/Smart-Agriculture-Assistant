@@ -92,6 +92,23 @@ def home():
     return render_template("home.html")
 
 
+@app.route("/service-worker.js")
+def service_worker():
+    """
+    Serve the service worker from the site root.
+
+    A service worker can only control pages inside its own folder, so when the
+    file was served from /static/ it was limited to static files and could not
+    handle page navigation. Serving it from "/" gives it the whole site.
+    """
+    response = send_from_directory(
+        app.static_folder, "service-worker.js", mimetype="application/javascript"
+    )
+    response.headers["Service-Worker-Allowed"] = "/"
+    response.headers["Cache-Control"] = "no-cache"
+    return response
+
+
 @app.route("/signup", methods=["GET", "POST"])
 def signup():
     return _signup_page(force_demo=False)
