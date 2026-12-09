@@ -40,7 +40,8 @@ if ("serviceWorker" in navigator) {
       if (!signedIn) return;
 
       var appPages = [
-        "/", "/crop-recommendation", "/disease-detection",
+        "/", "/dashboard", "/history",
+        "/crop-recommendation", "/disease-detection",
         "/weather", "/profitability", "/market-prices",
 
         "/offline",
@@ -51,6 +52,10 @@ if ("serviceWorker" in navigator) {
         "/static/vendor/onnxruntime/ort.wasm.min.mjs",
         "/static/vendor/onnxruntime/ort-wasm-simd-threaded.mjs",
         "/static/vendor/onnxruntime/ort-wasm-simd-threaded.wasm",
+
+        "/static/vendor/firebase/firebase-app-compat.js",
+        "/static/vendor/firebase/firebase-auth-compat.js",
+        "/static/js/firebase-client.js",
 
 
         "/static/offline/weather_cache.json",

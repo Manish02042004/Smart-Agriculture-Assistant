@@ -2,7 +2,7 @@
 
 
 
-var CACHE_NAME = "saa-shell-v23";
+var CACHE_NAME = "saa-shell-v24";
 
 
 
@@ -20,6 +20,7 @@ var PAGES_TO_CACHE = [
   "/static/css/style.css",
   "/static/js/main.js",
   "/static/js/auth.js",
+  "/static/js/firebase-client.js",
   "/static/js/offline-auth.js",
   "/static/js/offline-crop.js",
   "/static/js/offline-disease.js",
@@ -87,8 +88,7 @@ self.addEventListener("fetch", function (event) {
 
 
   var path = new URL(request.url).pathname;
-  if (path.indexOf("/dashboard") === 0 || path.indexOf("/history") === 0 ||
-      path.indexOf("/uploads/") === 0) {
+  if (path.indexOf("/uploads/") === 0) {
     return;
   }
 
