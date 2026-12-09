@@ -58,7 +58,7 @@ CATEGORICAL_FEATURES = [
 INPUT_LIMITS = {
     "N": (0, 1000), "P": (0, 300), "K": (0, 1000),
     "Temperature_C": (0, 50), "Humidity_%": (0, 100),
-    "pH": (3.0, 10.0), "Rainfall_mm": (0, 600), "Elevation_m": (0, 4000),
+    "pH": (3.0, 10.0), "Rainfall_mm": (0, 1600), "Elevation_m": (0, 4000),
 }
 
 
